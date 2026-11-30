@@ -1,0 +1,10 @@
+Directory,Installation Path
+hadoop_data,/home/adriana/hadoop_data
+apache-hive-4.0.1,/home/adriana/apache-hive-4.0.1
+kafka_2.13-3.9.2,/home/adriana/kafka_2.13-3.9.2
+hadoop_setup,/home/adriana/hadoop_setup
+hadoop-3.4.2,/home/adriana/hadoop-3.4.2
+hive_setup,/home/adriana/hive_setup
+kafka-data,/home/adriana/kafka-data
+ycsb-0.17.0,/home/adriana/ycsb-0.17.0
+hive_metastore,/home/adriana/CA2_BigData/hive_metastore

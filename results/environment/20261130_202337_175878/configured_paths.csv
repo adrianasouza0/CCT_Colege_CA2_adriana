@@ -1,0 +1,7 @@
+Directory,Exists,In PATH
+/usr/lib/jvm/java-17-openjdk-amd64/bin,True,True
+/home/adriana/hadoop-3.4.2/bin,True,True
+/home/adriana/hadoop-3.4.2/sbin,True,True
+/home/adriana/apache-hive-4.0.1/bin,True,True
+/home/adriana/kafka_2.13-3.9.2/bin,True,True
+/home/adriana/ycsb-0.17.0/bin,True,True

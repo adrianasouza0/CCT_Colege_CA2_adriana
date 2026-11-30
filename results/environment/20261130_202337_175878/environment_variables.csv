@@ -1,0 +1,10 @@
+Variable,Value
+JAVA_HOME,/usr/lib/jvm/java-11-openjdk-amd64
+HADOOP_HOME,/usr/local/hadoop
+HADOOP_CONF_DIR,Not configured
+HIVE_HOME,Not configured
+SPARK_HOME,Not configured
+KAFKA_HOME,Not configured
+YCSB_HOME,Not configured
+PYSPARK_PYTHON,Not configured
+PYSPARK_DRIVER_PYTHON,Not configured

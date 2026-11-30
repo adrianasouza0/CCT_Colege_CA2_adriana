@@ -1,0 +1,8 @@
+Installation,JAVA_HOME,Version,Status
+default-java,/usr/lib/jvm/default-java,"openjdk version ""25.0.5.1"" 2026-11-17",Success
+java-1.11.0-openjdk-amd64,/usr/lib/jvm/java-1.11.0-openjdk-amd64,"openjdk version ""11.0.32.1"" 2026-08-18",Success
+java-1.17.0-openjdk-amd64,/usr/lib/jvm/java-1.17.0-openjdk-amd64,"openjdk version ""17.0.21.1"" 2026-11-17",Success
+java-1.25.0-openjdk-amd64,/usr/lib/jvm/java-1.25.0-openjdk-amd64,"openjdk version ""25.0.5.1"" 2026-11-17",Success
+java-11-openjdk-amd64,/usr/lib/jvm/java-11-openjdk-amd64,"openjdk version ""11.0.32.1"" 2026-08-18",Success
+java-17-openjdk-amd64,/usr/lib/jvm/java-17-openjdk-amd64,"openjdk version ""17.0.21.1"" 2026-11-17",Success
+java-25-openjdk-amd64,/usr/lib/jvm/java-25-openjdk-amd64,"openjdk version ""25.0.5.1"" 2026-11-17",Success

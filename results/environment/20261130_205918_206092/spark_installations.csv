@@ -1,0 +1,8 @@
+Environment,Python,Status,Output
+Current Environment,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,Not available,"Traceback (most recent call last):
+  File [35m""<string>""[0m, line [35m1[0m, in [35m<module>[0m
+    [1;31mimport pyspark[0m; print(pyspark.__version__); print(pyspark.__file__)
+    [1;31m^^^^^^^^^^^^^^[0m
+[1;35mModuleNotFoundError[0m: [35mNo module named 'pyspark'[0m"
+Previous Environment,/home/adriana/CA2_BigData/.venv/bin/python,Found,"4.0.1
+/home/adriana/CA2_BigData/.venv/lib/python3.13/site-packages/pyspark/__init__.py"

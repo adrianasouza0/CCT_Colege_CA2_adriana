@@ -1,0 +1,37 @@
+Technology,Status,Return Code,Output
+Java,Success,0.0,"openjdk version ""17.0.21.1"" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)"
+Hadoop,Success,0.0,"Hadoop 3.4.2
+Source code repository https://github.com/apache/hadoop.git -r 84e8b89ee2ebe6923691205b9e171badde7a495c
+Compiled by ahmarsu on 2025-08-20T10:30Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum fa94c67d4b4be021b9e9515c9b0f7b6
+This command was run using /home/adriana/hadoop-3.4.2/share/hadoop/common/hadoop-common-3.4.2.jar"
+HDFS,Success,0.0,"Hadoop 3.4.2
+Source code repository https://github.com/apache/hadoop.git -r 84e8b89ee2ebe6923691205b9e171badde7a495c
+Compiled by ahmarsu on 2025-08-20T10:30Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.23.4
+From source with checksum fa94c67d4b4be021b9e9515c9b0f7b6
+This command was run using /home/adriana/hadoop-3.4.2/share/hadoop/common/hadoop-common-3.4.2.jar"
+Hive,Error,,"Command '['hive', '--version']' timed out after 60 seconds"
+Apache Spark,Error,,[Errno 2] No such file or directory: 'spark-submit'
+MySQL,Success,0.0,mysql  Ver 8.4.13-0ubuntu0.26.04.2 for Linux on x86_64 ((Ubuntu))
+MongoDB Server,Success,0.0,"db version v9.0.8
+Build Info: {
+    ""version"": ""9.0.8"",
+    ""gitVersion"": ""115a0fe2dcd8edd5bacd4557bd2e741a8e080665"",
+    ""openSSLVersion"": ""OpenSSL 3.5.5 27 Jan 2026"",
+    ""modules"": [],
+    ""allocator"": ""tcmalloc-google"",
+    ""javascriptEngine"": ""mozjs-wasm"",
+    ""environment"": {
+        ""distmod"": ""ubuntu2604"",
+        ""distarch"": ""x86_64"",
+        ""target_arch"": ""x86_64""
+    }
+}"
+MongoDB Shell,Success,0.0,2.10.0
+Apache Kafka,Success,0.0,3.9.2

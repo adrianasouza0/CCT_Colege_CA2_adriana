@@ -1,0 +1,11 @@
+Technology,Command,Executable Path,Status
+Java,java,/usr/bin/java,Found
+Hadoop,hadoop,Not found,Not found
+HDFS,hdfs,Not found,Not found
+Hive,hive,Not found,Not found
+Apache Spark,spark-submit,Not found,Not found
+MySQL,mysql,/usr/bin/mysql,Found
+MongoDB Server,mongod,/usr/bin/mongod,Found
+MongoDB Shell,mongosh,/usr/bin/mongosh,Found
+Apache Kafka,kafka-topics.sh,Not found,Not found
+YCSB,ycsb,Not found,Not found

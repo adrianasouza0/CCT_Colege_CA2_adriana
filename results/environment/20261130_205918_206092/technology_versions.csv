@@ -1,0 +1,25 @@
+Technology,Status,Output
+Java,Success,"openjdk version ""25.0.5.1"" 2026-11-17
+OpenJDK Runtime Environment (build 25.0.5.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 25.0.5.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)"
+Hadoop,Error,[Errno 2] No such file or directory: 'hadoop'
+HDFS,Error,[Errno 2] No such file or directory: 'hdfs'
+Hive,Error,[Errno 2] No such file or directory: 'hive'
+Apache Spark,Error,[Errno 2] No such file or directory: 'spark-submit'
+MySQL,Success,mysql  Ver 8.4.13-0ubuntu0.26.04.2 for Linux on x86_64 ((Ubuntu))
+MongoDB Server,Success,"db version v9.0.8
+Build Info: {
+    ""version"": ""9.0.8"",
+    ""gitVersion"": ""115a0fe2dcd8edd5bacd4557bd2e741a8e080665"",
+    ""openSSLVersion"": ""OpenSSL 3.5.5 27 Jan 2026"",
+    ""modules"": [],
+    ""allocator"": ""tcmalloc-google"",
+    ""javascriptEngine"": ""mozjs-wasm"",
+    ""environment"": {
+        ""distmod"": ""ubuntu2604"",
+        ""distarch"": ""x86_64"",
+        ""target_arch"": ""x86_64""
+    }
+}"
+MongoDB Shell,Success,2.10.0
+Apache Kafka,Error,[Errno 2] No such file or directory: 'kafka-topics.sh'

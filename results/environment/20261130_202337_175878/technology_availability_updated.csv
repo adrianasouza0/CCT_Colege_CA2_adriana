@@ -1,0 +1,11 @@
+Technology,Command,Executable Path,Status
+Java,java,/usr/lib/jvm/java-17-openjdk-amd64/bin/java,Found
+Hadoop,hadoop,/home/adriana/hadoop-3.4.2/bin/hadoop,Found
+HDFS,hdfs,/home/adriana/hadoop-3.4.2/bin/hdfs,Found
+Hive,hive,/home/adriana/apache-hive-4.0.1/bin/hive,Found
+Apache Spark,spark-submit,Not found,Not found
+MySQL,mysql,/usr/bin/mysql,Found
+MongoDB Server,mongod,/usr/bin/mongod,Found
+MongoDB Shell,mongosh,/usr/bin/mongosh,Found
+Apache Kafka,kafka-topics.sh,/home/adriana/kafka_2.13-3.9.2/bin/kafka-topics.sh,Found
+YCSB,ycsb,/home/adriana/ycsb-0.17.0/bin/ycsb,Found

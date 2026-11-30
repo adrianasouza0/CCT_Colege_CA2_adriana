@@ -1,0 +1,7 @@
+Variable,Configured Path,Path Exists
+JAVA_HOME,/usr/lib/jvm/java-11-openjdk-amd64,True
+HADOOP_HOME,/usr/local/hadoop,False
+HIVE_HOME,Not configured,False
+SPARK_HOME,Not configured,False
+KAFKA_HOME,Not configured,False
+YCSB_HOME,Not configured,False

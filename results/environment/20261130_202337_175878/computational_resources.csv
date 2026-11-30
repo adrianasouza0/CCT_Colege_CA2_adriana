@@ -1,0 +1,14 @@
+Resource,Value
+Operating System,Linux
+OS Distribution,Ubuntu 26.04 LTS
+Kernel Version,7.0.0-44-generic
+Architecture,x86_64
+Logical CPUs,3
+RAM Total (GiB),3.38
+RAM Available (GiB),1.22
+RAM Usage (%),63.9
+Swap Total (GiB),3.29
+Swap Used (GiB),0.69
+Disk Total (GiB),58.88
+Disk Free (GiB),30.95
+Disk Usage (%),45.0
