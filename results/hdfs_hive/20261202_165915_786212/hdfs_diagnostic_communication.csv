@@ -1,0 +1,5 @@
+Status,Output,Error
+Success,"Found 3 items
+drwxr-xr-x   - adriana supergroup          0 2026-11-19 17:45 /ca2
+drwx-wx-wx   - adriana supergroup          0 2026-11-19 17:35 /tmp
+drwxr-xr-x   - adriana supergroup          0 2026-11-19 17:27 /user",

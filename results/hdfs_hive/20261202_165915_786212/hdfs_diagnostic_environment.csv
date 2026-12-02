@@ -1,0 +1,4 @@
+Variable,Value,Path Exists
+JAVA_HOME,/usr/lib/jvm/java-17-openjdk-amd64,True
+HADOOP_HOME,/home/adriana/hadoop-3.4.2,True
+HADOOP_CONF_DIR,/home/adriana/hadoop-3.4.2/etc/hadoop,True
