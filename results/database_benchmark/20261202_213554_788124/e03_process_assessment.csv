@@ -1,0 +1,10 @@
+Technology,PID,Process,RSS Memory (MiB),Current Kernel,Recommendation
+Spark,23970,java,124.8672,False,Review Residual Spark Process
+Jupyter Kernel,25960,python,143.2148,True,Keep Current Kernel
+HDFS NameNode,6273,java,89.4023,False,Candidate for Graceful Shutdown
+Jupyter Kernel,23695,python,69.4297,False,Review and Close if Unused
+HDFS DataNode,6391,java,69.0703,False,Candidate for Graceful Shutdown
+HDFS SecondaryNameNode,6663,java,33.625,False,Candidate for Graceful Shutdown
+MySQL,1758,mysqld,14.7578,False,Keep for MySQL Validation
+Jupyter Kernel,23281,python,10.5664,False,Review and Close if Unused
+Jupyter Kernel,5805,python,9.9375,False,Review and Close if Unused

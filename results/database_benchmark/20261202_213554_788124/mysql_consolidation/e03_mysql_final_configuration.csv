@@ -1,0 +1,21 @@
+Parameter,Value,Unit
+Database Technology,MySQL,
+Server Version,8.4.13-0ubuntu0.26.04.2,
+Database,ycsb_e03,
+Table,usertable,
+Storage Engine,InnoDB,
+Primary Key,YCSB_KEY,
+Total Columns,11,columns
+Data Fields,10,fields
+Maximum Field Length,255,characters
+Validated Synthetic Field Size,100,bytes
+Character Set,utf8mb4,
+Server Collation,utf8mb4_0900_ai_ci,
+InnoDB Buffer Pool Size,134217728,bytes
+InnoDB Log Buffer Size,67108864,bytes
+InnoDB Redo Log Capacity,104857600,bytes
+Transaction Isolation,REPEATABLE-READ,
+Maximum Connections,151,connections
+Binary Logging,ON,
+Connection Port,3306,
+Final Validated Record Count,0,records

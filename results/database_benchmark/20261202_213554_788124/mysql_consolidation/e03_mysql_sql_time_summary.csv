@@ -1,0 +1,4 @@
+Stage,SQL Operation Calls,Execution Time (s)
+Schema Configuration,8,2.424630345998594
+Metadata Recovery,7,1.3680921679988387
+Functional CRUD Validation,10,2.151692103001551

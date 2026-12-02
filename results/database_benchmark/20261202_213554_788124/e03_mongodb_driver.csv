@@ -1,0 +1,3 @@
+Binding,Library,Size (KiB),Path
+MongoDB,mongo-java-driver-3.8.0.jar,1989.5039,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongo-java-driver-3.8.0.jar
+MongoDB,mongodb-async-driver-2.0.1.jar,538.667,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar

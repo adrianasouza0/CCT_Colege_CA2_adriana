@@ -1,0 +1,11 @@
+Position,Column,Data Type,Maximum Length,Nullable,Key
+1,YCSB_KEY,varchar,255,NO,PRI
+2,FIELD0,varchar,255,YES,
+3,FIELD1,varchar,255,YES,
+4,FIELD2,varchar,255,YES,
+5,FIELD3,varchar,255,YES,
+6,FIELD4,varchar,255,YES,
+7,FIELD5,varchar,255,YES,
+8,FIELD6,varchar,255,YES,
+9,FIELD7,varchar,255,YES,
+10,FIELD8,varchar,255,YES,

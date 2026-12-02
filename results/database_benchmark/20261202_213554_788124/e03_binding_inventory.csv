@@ -1,0 +1,19 @@
+Binding,Library,Size (KiB),Path
+JDBC,commons-collections-3.2.1.jar,561.9033,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/commons-collections-3.2.1.jar
+JDBC,commons-lang-2.4.jar,255.6729,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/commons-lang-2.4.jar
+JDBC,commons-pool-1.5.4.jar,93.9658,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/commons-pool-1.5.4.jar
+JDBC,geronimo-jms_1.1_spec-1.1.1.jar,31.6006,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/geronimo-jms_1.1_spec-1.1.1.jar
+JDBC,geronimo-jta_1.1_spec-1.1.1.jar,15.6543,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/geronimo-jta_1.1_spec-1.1.1.jar
+JDBC,jdbc-binding-0.17.0.jar,23.6777,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/jdbc-binding-0.17.0.jar
+JDBC,mysql-connector-j-9.0.0.jar,2529.4131,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/mysql-connector-j-9.0.0.jar
+JDBC,openjpa-jdbc-2.1.1.jar,1380.9277,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/openjpa-jdbc-2.1.1.jar
+JDBC,openjpa-kernel-2.1.1.jar,1355.3936,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/openjpa-kernel-2.1.1.jar
+JDBC,openjpa-lib-2.1.1.jar,457.8242,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/openjpa-lib-2.1.1.jar
+JDBC,serp-1.13.1.jar,201.0518,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/serp-1.13.1.jar
+MongoDB,logback-classic-1.1.2.jar,264.4043,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/logback-classic-1.1.2.jar
+MongoDB,logback-core-1.1.2.jar,417.7041,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/logback-core-1.1.2.jar
+MongoDB,mongo-java-driver-3.8.0.jar,1989.5039,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongo-java-driver-3.8.0.jar
+MongoDB,mongodb-async-driver-2.0.1.jar,538.667,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar
+MongoDB,mongodb-binding-0.17.0.jar,19.2031,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-binding-0.17.0.jar
+MongoDB,slf4j-api-1.7.25.jar,40.2373,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/slf4j-api-1.7.25.jar
+MongoDB,snappy-java-1.1.7.1.jar,1971.6924,/home/adriana/ycsb-0.17.0/mongodb-binding/lib/snappy-java-1.1.7.1.jar

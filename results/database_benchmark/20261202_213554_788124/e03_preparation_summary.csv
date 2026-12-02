@@ -1,0 +1,2 @@
+Experiment,Run ID,Current Kernel PID,Java 17 Available,YCSB Java Environment Valid,MySQL Binding Driver Available,MongoDB Binding Driver Available,Mean Available RAM (GiB),Mean Swap In (KiB/s),Mean Swap Out (KiB/s),Passed Checks,Total Checks,Processes Terminated,Global Java Configuration Modified,Execution Time (s),Status
+E03,20261202_213554_788124,25960,True,True,True,True,1.0565,3.1847,0.0,6,6,0,False,60.5517,Success

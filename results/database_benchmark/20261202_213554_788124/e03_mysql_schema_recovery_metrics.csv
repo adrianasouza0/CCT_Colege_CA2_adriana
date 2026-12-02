@@ -1,0 +1,3 @@
+Stage,Detected Columns,Passed Checks,Failed Checks
+Before Recovery,10,9,2
+After Recovery,11,11,0

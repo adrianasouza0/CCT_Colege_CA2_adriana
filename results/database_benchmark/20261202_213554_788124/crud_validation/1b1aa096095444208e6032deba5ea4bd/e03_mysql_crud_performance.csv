@@ -1,0 +1,11 @@
+Operation,Execution Time (s),Return Code,SQL Successful,Expected Error,Observed Error,Validation Passed
+Initial Record Count,0.6657251249998808,0,True,,,True
+CREATE - Insert Record,0.2296403310028836,0,True,,,True
+READ - Retrieve Record,0.23685914800080354,0,True,,,True
+Duplicate Primary Key Rejection,0.16541444399990723,1,False,1062.0,1062.0,True
+Duplicate Record Count Validation,0.17833053800131893,0,True,,,True
+UPDATE - Modify Record,0.17037291700034984,0,True,,,True
+UPDATE - Verify Modified Values,0.1449139500000456,0,True,,,True
+DELETE - Remove Test Record,0.13288206299694139,0,True,,,True
+DELETE - Verify Record Absence,0.10965799699988565,0,True,,,True
+Final Record Count,0.11789558999953442,0,True,,,True

@@ -1,0 +1,4 @@
+Service,Port,Listening,Expected,Passed
+MySQL,3306,True,True,True
+MongoDB,27017,False,False,True
+HDFS,9000,False,False,True

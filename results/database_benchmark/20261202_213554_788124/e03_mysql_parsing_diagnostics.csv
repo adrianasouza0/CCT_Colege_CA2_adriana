@@ -1,0 +1,12 @@
+Column,Expected Fields,Observed Fields,Raw Row,Parsing Valid
+YCSB_KEY,6,6,'1\tYCSB_KEY\tvarchar\t255\tNO\tPRI',True
+FIELD0,6,6,'2\tFIELD0\tvarchar\t255\tYES\t',True
+FIELD1,6,6,'3\tFIELD1\tvarchar\t255\tYES\t',True
+FIELD2,6,6,'4\tFIELD2\tvarchar\t255\tYES\t',True
+FIELD3,6,6,'5\tFIELD3\tvarchar\t255\tYES\t',True
+FIELD4,6,6,'6\tFIELD4\tvarchar\t255\tYES\t',True
+FIELD5,6,6,'7\tFIELD5\tvarchar\t255\tYES\t',True
+FIELD6,6,6,'8\tFIELD6\tvarchar\t255\tYES\t',True
+FIELD7,6,6,'9\tFIELD7\tvarchar\t255\tYES\t',True
+FIELD8,6,6,'10\tFIELD8\tvarchar\t255\tYES\t',True
+FIELD9,6,5,'11\tFIELD9\tvarchar\t255\tYES',False

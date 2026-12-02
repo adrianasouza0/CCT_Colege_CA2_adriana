@@ -1,0 +1,9 @@
+Operation,Execution Time (s),Return Code,Success
+Database Availability Validation,0.6125520410023455,0,True
+Existing Table Validation,0.42066611200061743,0,True
+Relational Table Configuration,0.1313572799990652,0,True
+Schema Metadata Retrieval,0.13205235799978254,0,True
+Storage Engine Validation,0.3531440019978618,0,True
+Primary Key Validation,0.314508076000493,0,True
+Initial Record Count Validation,0.2969439049993525,0,True
+Table Definition Retrieval,0.16340657199907582,0,True

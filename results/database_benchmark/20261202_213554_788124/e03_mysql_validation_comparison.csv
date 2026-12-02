@@ -1,0 +1,12 @@
+Validation,Before Recovery,After Recovery
+Benchmark Database Available,True,True
+Table Configuration Successful,True,True
+Expected Column Count,False,True
+Expected Column Names and Order,False,True
+VARCHAR Data Types,True,True
+Expected Column Length,True,True
+Primary Key Not Nullable,True,True
+Primary Key Correctly Configured,True,True
+InnoDB Storage Engine,True,True
+Initial Table Empty,True,True
+MongoDB Remains Inactive,True,True

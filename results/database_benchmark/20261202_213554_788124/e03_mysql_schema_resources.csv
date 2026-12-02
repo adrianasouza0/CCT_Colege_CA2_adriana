@@ -1,0 +1,3 @@
+Stage,CPU Utilization (%),Total RAM (GiB),Available RAM (GiB),RAM Utilization (%),Used Swap (GiB),Swap Utilization (%)
+Before Schema Configuration,26.8,3.3841781616210938,0.9743499755859375,71.2,2.5998497009277344,79.0
+After Schema Configuration,82.9,3.3841781616210938,0.9836387634277344,70.9,2.6044998168945312,79.1

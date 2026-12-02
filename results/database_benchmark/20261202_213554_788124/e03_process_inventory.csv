@@ -1,0 +1,10 @@
+Technology,PID,Process,RSS Memory (MiB)
+Spark,23970,java,162.4141
+Jupyter Kernel,25960,python,143.0195
+HDFS NameNode,6273,java,86.7305
+Jupyter Kernel,23695,python,69.5039
+HDFS DataNode,6391,java,55.3633
+HDFS SecondaryNameNode,6663,java,34.7383
+MySQL,1758,mysqld,14.6602
+Jupyter Kernel,23281,python,10.5664
+Jupyter Kernel,5805,python,9.9375

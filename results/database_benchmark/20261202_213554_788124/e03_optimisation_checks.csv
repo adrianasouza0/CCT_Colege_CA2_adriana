@@ -1,0 +1,9 @@
+Validation,Passed,Status
+Current Kernel Preserved,True,Success
+MySQL Service Available,True,Success
+MongoDB Inactive,True,Success
+HDFS Inactive,True,Success
+Residual Spark Processes Released,False,Review Required
+Previous Jupyter Kernels Released,False,Review Required
+Preliminary RAM Availability,True,Success
+Post-Optimisation Monitoring Completed,True,Success

@@ -1,0 +1,2 @@
+Index,Column,Non Unique,Index Type
+PRIMARY,YCSB_KEY,0,BTREE

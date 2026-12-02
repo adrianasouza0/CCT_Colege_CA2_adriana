@@ -1,0 +1,6 @@
+Component,Path,Available
+YCSB Installation,/home/adriana/ycsb-0.17.0,True
+YCSB Launcher,/home/adriana/ycsb-0.17.0/bin/ycsb,True
+Workloads Directory,/home/adriana/ycsb-0.17.0/workloads,True
+JDBC Binding,/home/adriana/ycsb-0.17.0/jdbc-binding,True
+MongoDB Binding,/home/adriana/ycsb-0.17.0/mongodb-binding,True

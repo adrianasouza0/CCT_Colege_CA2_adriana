@@ -1,0 +1,12 @@
+Column,Before Recovery,After Recovery,Status
+YCSB_KEY,True,True,Preserved
+FIELD0,True,True,Preserved
+FIELD1,True,True,Preserved
+FIELD2,True,True,Preserved
+FIELD3,True,True,Preserved
+FIELD4,True,True,Preserved
+FIELD5,True,True,Preserved
+FIELD6,True,True,Preserved
+FIELD7,True,True,Preserved
+FIELD8,True,True,Preserved
+FIELD9,False,True,Recovered

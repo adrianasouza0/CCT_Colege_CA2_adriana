@@ -1,0 +1,2 @@
+Table,Storage Engine,Collation
+usertable,InnoDB,utf8mb4_0900_ai_ci

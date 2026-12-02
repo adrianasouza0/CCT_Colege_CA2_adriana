@@ -1,0 +1,2 @@
+Experiment,Run ID,MySQL Version,Authentication Successful,Visible Databases,Benchmark Database Exists,Configuration Parameters,InnoDB Available,Default Storage Engine,InnoDB Buffer Pool (MiB),Available RAM (GiB),Passed Checks,Total Checks,Databases Modified,Server Configuration Modified,Elapsed Step Time (s),Status
+E03,20261202_213554_788124,8.4.13-0ubuntu0.26.04.2,True,3,False,17,True,InnoDB,128.0,1.1567,10,10,False,False,119.7037,Success

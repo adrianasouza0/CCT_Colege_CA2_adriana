@@ -1,0 +1,5 @@
+Workload,Description,Available,Read Proportion,Update Proportion,Insert Proportion,Scan Proportion,Read-Modify-Write Proportion,Path
+A,Update Heavy,True,0.5,0.5,0.0,0.0,0.0,/home/adriana/ycsb-0.17.0/workloads/workloada
+B,Read Mostly,True,0.95,0.05,0.0,0.0,0.0,/home/adriana/ycsb-0.17.0/workloads/workloadb
+C,Read Only,True,1.0,0.0,0.0,0.0,0.0,/home/adriana/ycsb-0.17.0/workloads/workloadc
+F,Read-Modify-Write,True,0.5,0.0,0.0,0.0,0.5,/home/adriana/ycsb-0.17.0/workloads/workloadf

@@ -1,0 +1,8 @@
+Operation,Execution Time (s),Return Code,Success
+Actual Column Count Validation,0.6439612249996571,0,True
+Original Metadata Parsing Diagnostics,0.1461999029997969,0,True
+Safe Schema Metadata Retrieval,0.13710782300040592,0,True
+Storage Engine Revalidation,0.1005789580012788,0,True
+Primary Key Revalidation,0.10154206899824203,0,True
+Record Count Revalidation,0.10467876799884834,0,True
+Database Access Revalidation,0.13402342200060957,0,True

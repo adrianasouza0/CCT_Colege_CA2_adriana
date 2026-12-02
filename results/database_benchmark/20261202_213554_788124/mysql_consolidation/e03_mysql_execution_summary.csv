@@ -1,0 +1,5 @@
+Stage,Execution Time (s),Contribution (%)
+Server Configuration Inventory,119.7037,85.33739309095031
+Relational Schema Configuration,8.2514,5.882466167300321
+Metadata Parsing Recovery,4.1174,2.935315970288962
+Functional CRUD Validation,8.1986,5.8448247714604085

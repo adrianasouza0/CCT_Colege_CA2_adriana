@@ -1,0 +1,6 @@
+Service,Status,Return Code,Execution Time (s)
+mysql,active,0,0.5601
+mongod,inactive,3,0.5846
+mongodb,inactive,4,0.1901
+kafka,inactive,4,0.163
+hadoop,inactive,4,0.0569

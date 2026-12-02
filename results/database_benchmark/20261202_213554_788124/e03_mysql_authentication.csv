@@ -1,0 +1,3 @@
+Method,Success,Execution Time (s)
+Local Socket,False,0.759869487999822
+TCP Authentication,True,0.7997464279978885

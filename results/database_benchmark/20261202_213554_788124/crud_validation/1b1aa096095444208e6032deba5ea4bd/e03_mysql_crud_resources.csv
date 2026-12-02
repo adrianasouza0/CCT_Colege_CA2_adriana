@@ -1,0 +1,3 @@
+Stage,CPU Utilization (%),Total RAM (GiB),Available RAM (GiB),RAM Utilization (%),Used Swap (GiB),Swap Utilization (%)
+Before CRUD Validation,71.1,3.3841781616210938,0.9727210998535156,71.3,2.6276473999023438,79.8
+After CRUD Validation,47.6,3.3841781616210938,0.9720420837402344,71.3,2.62506103515625,79.7

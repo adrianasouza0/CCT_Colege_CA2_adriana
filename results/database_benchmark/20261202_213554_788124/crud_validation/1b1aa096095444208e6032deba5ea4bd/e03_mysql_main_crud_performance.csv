@@ -1,0 +1,5 @@
+Operation,Execution Time (s),Return Code,SQL Successful,Expected Error,Observed Error,Validation Passed,CRUD Operation
+CREATE - Insert Record,0.2296403310028836,0,True,,,True,CREATE
+READ - Retrieve Record,0.23685914800080354,0,True,,,True,READ
+UPDATE - Modify Record,0.17037291700034984,0,True,,,True,UPDATE
+DELETE - Remove Test Record,0.13288206299694139,0,True,,,True,DELETE

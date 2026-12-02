@@ -1,0 +1,7 @@
+Service,Host,Port,Listening
+MySQL,127.0.0.1,3306,True
+MongoDB,127.0.0.1,27017,False
+HDFS NameNode,127.0.0.1,9000,True
+Kafka,127.0.0.1,9092,False
+HiveServer2,127.0.0.1,10000,False
+Spark UI,127.0.0.1,4040,False

@@ -1,0 +1,13 @@
+Validation,Passed,Status
+Python Available,True,Success
+Java Available,True,Success
+MySQL Client Available,True,Success
+MySQL Server Available,True,Success
+MongoDB Server Available,True,Success
+MongoDB Shell Available,True,Success
+YCSB Components Available,True,Success
+Selected Workloads Available,True,Success
+MySQL Connector Available,True,Success
+MongoDB Driver Available,True,Success
+Preliminary RAM Availability,True,Success
+Preliminary Disk Availability,True,Success

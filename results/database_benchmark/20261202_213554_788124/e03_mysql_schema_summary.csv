@@ -1,0 +1,2 @@
+Experiment,Run ID,Database,Table,Storage Engine,Table Previously Existed,Column Count,Primary Key Valid,Initial Record Count,SQL Operations,Total SQL Operation Time (s),Passed Checks,Total Checks,Existing Records Deleted,Elapsed Step Time (s),Status,Recovery Required,Recovery SQL Time (s),Recovery Time (s)
+E03,20261202_213554_788124,ycsb_e03,usertable,InnoDB,True,11,True,0,8,2.4246,11,11,False,8.2514,Success,True,1.3681,4.1174

@@ -1,0 +1,7 @@
+Technology,Executable,Version,Available,Execution Time (s)
+Python,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,Python 3.13.15,True,0.1269
+Java,/usr/bin/java,"openjdk version ""25.0.5.1"" 2026-11-17",True,0.7897
+MySQL Client,/usr/bin/mysql,/usr/bin/mysql  Ver 8.4.13-0ubuntu0.26.04.2 for Linux on x86_64 ((Ubuntu)),True,0.1727
+MySQL Server,/usr/sbin/mysqld,/usr/sbin/mysqld  Ver 8.4.13-0ubuntu0.26.04.2 for Linux on x86_64 ((Ubuntu)),True,1.3138
+MongoDB Server,/usr/bin/mongod,db version v9.0.8,True,3.697
+MongoDB Shell,/usr/bin/mongosh,2.10.0,True,36.1014

@@ -1,0 +1,2 @@
+Experiment,Run ID,CRUD Execution ID,Database,Table,Initial Record Count,Final Record Count,Synthetic Fields,Expected Field Size (Bytes),CRUD Operations Executed,Total SQL Operations,Passed Checks,Total Checks,Validation Success Rate (%),Initial State Restored,Unexpected Error,Total SQL Operation Time (s),Elapsed Step Time (s),Status
+E03,20261202_213554_788124,1b1aa096095444208e6032deba5ea4bd,ycsb_e03,usertable,0,0,10,100,4,10,18,18,100.0,True,,2.1517,8.1986,Success

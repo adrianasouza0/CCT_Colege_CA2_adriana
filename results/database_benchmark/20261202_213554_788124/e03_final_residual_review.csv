@@ -1,0 +1,5 @@
+Technology,PID,Parent PID,Parent Process,Status,CPU Utilization (%),RSS Memory (MiB),Current Kernel
+Jupyter Kernel,5805,4634,jupyter-noteboo,sleeping,0.0,9.9375,False
+Jupyter Kernel,23281,4634,jupyter-noteboo,sleeping,0.0,10.23828125,False
+Jupyter Kernel,23695,4634,jupyter-noteboo,sleeping,0.0,10.26171875,False
+Spark,23970,23695,python,sleeping,0.4,14.71484375,False

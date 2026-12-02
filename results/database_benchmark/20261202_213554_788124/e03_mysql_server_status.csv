@@ -1,0 +1,12 @@
+Metric,Value
+Com_delete,0
+Com_insert,0
+Com_select,17
+Com_update,0
+Connections,35
+Innodb_buffer_pool_read_requests,19468
+Innodb_buffer_pool_reads,2041
+Questions,54
+Threads_connected,2
+Threads_running,2
+Uptime,20091

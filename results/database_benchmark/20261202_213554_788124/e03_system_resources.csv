@@ -1,0 +1,13 @@
+Resource,Value,Unit
+Operating System,Linux-7.0.0-44-generic-x86_64-with-glibc2.43,-
+Architecture,x86_64,-
+Logical CPUs,3,cores
+CPU Utilization,9.8,%
+Total RAM,3.3842,GiB
+Available RAM,1.0177,GiB
+RAM Utilization,69.9,%
+Total Swap,3.292,GiB
+Used Swap,2.7917,GiB
+Swap Utilization,84.8,%
+Available Disk,32.2132,GiB
+Disk Utilization,42.7,%

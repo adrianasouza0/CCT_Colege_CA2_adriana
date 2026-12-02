@@ -1,0 +1,2 @@
+Experiment,Run ID,Actual MySQL Columns,Columns Before Recovery,Columns After Recovery,Recovered Columns,Passed Checks Before,Passed Checks After,Total Checks,Validation Success Rate (%),Initial Record Count,Database Structure Modified,Existing Records Deleted,Recovery SQL Time (s),Elapsed Recovery Time (s),Status
+E03,20261202_213554_788124,11,10,11,1,9,11,11,100.0,0,False,False,1.3681,4.1174,Success

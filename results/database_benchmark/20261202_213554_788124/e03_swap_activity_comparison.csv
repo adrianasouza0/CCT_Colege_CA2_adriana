@@ -1,0 +1,3 @@
+Stage,Mean Available RAM (GiB),Mean Swap In (KiB/s),Mean Swap Out (KiB/s)
+Before Optimisation,1.0564926147460938,3.1846508522993,0.0
+After Optimisation,1.4219657897949218,23.33440487891408,0.0

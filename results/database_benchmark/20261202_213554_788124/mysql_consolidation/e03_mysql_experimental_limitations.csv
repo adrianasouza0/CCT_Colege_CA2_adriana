@@ -1,0 +1,7 @@
+Limitation,Evidence,Potential Impact,Mitigation
+Limited Physical Memory,Virtual machine with approximately 3.38 GiB of RAM,Memory contention and reduced scalability,Sequential execution and resource monitoring
+High Swap Utilization,Maximum observed: 79.8%,Additional storage I/O and latency variation,Monitor swap activity during benchmarks
+Single Record Functional Test,One synthetic CRUD record,No evidence of workload scalability,Execute multiple YCSB workload scenarios
+Point-in-Time Resource Measurements,Before and after measurements,Peak resource consumption not captured,Continuous monitoring during benchmark runs
+Client Execution Overhead,Separate MySQL client invocations,Execution time includes connection overhead,Use YCSB throughput and latency metrics
+YCSB Integration Pending,JDBC functional connection not tested,Benchmark compatibility not established,Validate JDBC binding in Step 4

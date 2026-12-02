@@ -1,0 +1,3 @@
+Resource,Observed,Recommended Minimum,Unit,Passed
+Available RAM,1.0177116394042969,0.75,GiB,True
+Available Disk,32.21318817138672,5.0,GiB,True

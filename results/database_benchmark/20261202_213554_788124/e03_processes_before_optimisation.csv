@@ -1,0 +1,10 @@
+Stage,Technology,PID,RSS Memory (MiB),Current Kernel
+Before Optimisation,MySQL,1758,14.7578125,False
+Before Optimisation,Jupyter Kernel,5805,9.9375,False
+Before Optimisation,HDFS NameNode,6273,96.15234375,False
+Before Optimisation,HDFS DataNode,6391,83.6484375,False
+Before Optimisation,HDFS SecondaryNameNode,6663,63.73828125,False
+Before Optimisation,Jupyter Kernel,23281,10.25390625,False
+Before Optimisation,Jupyter Kernel,23695,10.49609375,False
+Before Optimisation,Spark,23970,14.8984375,False
+Before Optimisation,Jupyter Kernel,25960,165.23046875,True

@@ -1,0 +1,8 @@
+Stopping namenodes on [localhost]
+localhost: WARNING: HADOOP_NAMENODE_OPTS has been replaced by HDFS_NAMENODE_OPTS. Using value of HADOOP_NAMENODE_OPTS.
+localhost: WARNING: namenode did not stop gracefully after 5 seconds: Trying to kill with kill -9
+Stopping datanodes
+localhost: WARNING: HADOOP_DATANODE_OPTS has been replaced by HDFS_DATANODE_OPTS. Using value of HADOOP_DATANODE_OPTS.
+localhost: WARNING: datanode did not stop gracefully after 5 seconds: Trying to kill with kill -9
+Stopping secondary namenodes [adriana-VirtualBox]
+

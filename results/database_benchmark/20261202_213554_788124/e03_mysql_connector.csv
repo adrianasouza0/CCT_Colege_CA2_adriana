@@ -1,0 +1,2 @@
+Binding,Library,Size (KiB),Path
+JDBC,mysql-connector-j-9.0.0.jar,2529.4131,/home/adriana/ycsb-0.17.0/jdbc-binding/lib/mysql-connector-j-9.0.0.jar

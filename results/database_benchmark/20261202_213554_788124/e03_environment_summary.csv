@@ -1,0 +1,2 @@
+Experiment,Run ID,Logical CPUs,Total RAM (GiB),Available RAM (GiB),RAM Utilization (%),Available Disk (GiB),Swap Utilization (%),Available Technologies,Available Workloads,MySQL Connector Available,MongoDB Driver Available,Active Relevant Processes,Passed Checks,Total Checks,Execution Time (s),Services Modified,Status
+E03,20261202_213554_788124,3,3.3842,1.0177,69.9,32.2132,84.8,6,4,True,True,9,12,12,69.8855,False,Success

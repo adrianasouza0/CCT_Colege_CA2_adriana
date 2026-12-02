@@ -1,0 +1,4 @@
+Stage,Passed Checks,Failed Checks,Total Checks,Success Rate (%)
+Server Configuration,10,0,10,100.0
+Relational Schema,11,0,11,100.0
+Functional CRUD,18,0,18,100.0

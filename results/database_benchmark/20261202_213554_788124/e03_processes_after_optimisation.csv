@@ -1,0 +1,7 @@
+Stage,Technology,PID,RSS Memory (MiB),Current Kernel
+After Optimisation,MySQL,1758,14.78125,False
+After Optimisation,Jupyter Kernel,5805,9.9375,False
+After Optimisation,Jupyter Kernel,23281,10.23828125,False
+After Optimisation,Jupyter Kernel,23695,10.26171875,False
+After Optimisation,Spark,23970,14.70703125,False
+After Optimisation,Jupyter Kernel,25960,158.83203125,True
