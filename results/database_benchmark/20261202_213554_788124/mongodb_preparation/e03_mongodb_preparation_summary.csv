@@ -1,0 +1,2 @@
+Experiment,Run ID,Database,Collection,Server Version,Storage Engine,Initial Record Count,Final Record Count,Passed Checks,Total Checks,Validation Success Rate (%),Recorded Operation Time (ms),Elapsed Step Time (s),YCSB Integration Validated,Status
+E03,20261202_213554_788124,ycsb_e03,usertable,9.0.8,wiredTiger,0,0,19,19,100.0,83.1553689968132,74.17210596000223,False,Success

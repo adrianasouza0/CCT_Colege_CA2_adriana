@@ -1,0 +1,12 @@
+Parameter,Value
+Database Technology,MongoDB
+Server Version,9.0.8
+Storage Engine,wiredTiger
+Host,127.0.0.1
+Port,27017
+Database,ycsb_e03
+Collection,usertable
+Document Identifier,_id
+Data Fields,10
+Field Size (bytes),100
+Authentication Requested,False

@@ -1,0 +1,8 @@
+Operation,Execution Time (ms),Outcome
+Insert,13.49292300074012,Success
+Read,21.214821998000843,Success
+Update,15.150159000768326,Success
+Read Updated Document,3.517515000567073,Success
+Duplicate Identifier Test,14.44236199677107,Expected Rejection
+Delete,6.139197001175489,Success
+Deletion Verification,9.198390998790273,Success
