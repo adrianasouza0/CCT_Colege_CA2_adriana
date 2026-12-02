@@ -1,0 +1,10 @@
+Dataset,Attribute,Compared Values,Matched Values,Mismatched Values,Match Rate (%)
+Stock Prices,open,10175,10175,0,100.0
+Stock Prices,high,10175,10175,0,100.0
+Stock Prices,low,10175,10175,0,100.0
+Stock Prices,close,10175,10175,0,100.0
+Stock Prices,adj_close,10175,10175,0,100.0
+Stock Prices,volume,10175,10175,0,100.0
+Twitter,date,10000,10000,0,100.0
+Twitter,ticker,10000,10000,0,100.0
+Twitter,tweet,10000,10000,0,100.0

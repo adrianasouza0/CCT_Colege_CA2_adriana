@@ -1,0 +1,11 @@
+Parameter,Expected Value,Actual Value,Match
+spark.driver.memory,512m,512m,True
+spark.sql.shuffle.partitions,4,4,True
+spark.default.parallelism,2,2,True
+spark.sql.adaptive.enabled,true,true,True
+spark.python.worker.reuse,true,true,True
+spark.ui.enabled,true,true,True
+spark.hadoop.fs.defaultFS,hdfs://localhost:9000,hdfs://localhost:9000,True
+spark.sql.session.timeZone,UTC,UTC,True
+spark.driver.bindAddress,127.0.0.1,127.0.0.1,True
+spark.driver.host,127.0.0.1,127.0.0.1,True

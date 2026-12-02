@@ -1,0 +1,5 @@
+6273 org.apache.hadoop.hdfs.server.namenode.NameNode
+6663 org.apache.hadoop.hdfs.server.namenode.SecondaryNameNode
+6391 org.apache.hadoop.hdfs.server.datanode.DataNode
+23739 jdk.jcmd/sun.tools.jps.Jps
+

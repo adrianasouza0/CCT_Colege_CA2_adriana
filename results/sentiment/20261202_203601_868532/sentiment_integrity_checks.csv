@@ -1,0 +1,15 @@
+Validation,Passed,Status
+Original Date Format Valid,True,Success
+Complete Record Count,True,Success
+Unique Record IDs,True,Success
+No Missing Values,True,Success
+Complete Key Correspondence,True,Success
+Complete Textual Correspondence,True,Success
+Complete Ticker Correspondence,True,Success
+Corrected Date Correspondence,True,Success
+Valid Individual Scores,True,Success
+Valid Compound Scores,True,Success
+Valid Score Sum,True,Success
+Consistent Sentiment Labels,True,Success
+Complete Partition Processing,True,Success
+Complete Partition Record Count,True,Success

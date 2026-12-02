@@ -1,0 +1,4 @@
+Text,Positive Score,Negative Score,Neutral Score,Compound Score,Expected Sentiment,Predicted Sentiment,Passed
+This is absolutely wonderful!,0.588,0.0,0.412,0.6468,Positive,Positive,True
+This is terrible and disappointing.,0.0,0.677,0.323,-0.743,Negative,Negative,True
+The meeting starts at noon.,0.0,0.0,1.0,0.0,Neutral,Neutral,True

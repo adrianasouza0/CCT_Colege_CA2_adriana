@@ -1,0 +1,12 @@
+Validation,Passed,Status
+Financial Record Count,True,Success
+Twitter Record Count,True,Success
+Schema Match,True,Success
+No Missing Values,True,Success
+No Duplicate Rows,True,Success
+No Duplicate Keys,True,Success
+Valid Dates,True,Success
+Complete Record Key Correspondence,True,Success
+Complete Attribute Correspondence,True,Success
+Complete Textual Correspondence,True,Success
+Financial Consistency,True,Success

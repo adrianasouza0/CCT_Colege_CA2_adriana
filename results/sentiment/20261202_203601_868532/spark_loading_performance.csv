@@ -1,0 +1,6 @@
+Operation,Records,Execution Time (s),Throughput (records/s)
+Spark Stock Loading and Collection,10175,27.883955552999396,364.9051864488969
+Spark Twitter Loading and Collection,10000,10.110515349999332,989.0692663851859
+Combined Spark Loading,20175,37.99447090299873,530.9983142417619
+Local Reference Loading,20175,1.1579060040003242,17423.694091143472
+Python Integrity Validation,20175,3.4034694000001764,5927.7747583095515

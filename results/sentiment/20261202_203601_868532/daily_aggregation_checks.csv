@@ -1,0 +1,16 @@
+Validation,Passed,Status
+Complete Daily Key Correspondence,True,Success
+Complete Attribute Correspondence,True,Success
+Unique Daily Keys,True,Success
+No Missing Values,True,Success
+Finite Numeric Values,True,Success
+Complete Tweet Conservation,True,Success
+Complete Sentiment Conservation,True,Success
+Positive Daily Tweet Counts,True,Success
+Valid Sentiment Ratios,True,Success
+Valid Ratio Sum,True,Success
+Valid Class Counts,True,Success
+Valid Compound Scores,True,Success
+Valid Sentiment Balance,True,Success
+Valid Compound Mean Bounds,True,Success
+Valid Standard Deviation,True,Success

@@ -1,0 +1,3 @@
+Stage,Available RAM (GiB),RAM Utilization (%)
+Before Spark Release,0.5826683044433594,82.8
+After Spark Release,0.6098480224609375,82.0

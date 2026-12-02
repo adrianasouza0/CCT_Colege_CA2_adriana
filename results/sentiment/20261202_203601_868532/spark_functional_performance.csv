@@ -1,0 +1,5 @@
+Operation,Execution Time (s)
+Spark Initialization,77.67470432899972
+Synthetic Data Processing,138.9500640490005
+Python Worker Validation,37.434681617000024
+Spark-HDFS Validation,78.84383800000069

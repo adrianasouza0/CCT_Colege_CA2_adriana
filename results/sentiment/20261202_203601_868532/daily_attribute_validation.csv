@@ -1,0 +1,16 @@
+Attribute,Compared Values,Matched Values,Mismatched Values,Match Rate (%)
+tweet_count,2335,2335,0,100.0
+mean_compound,2335,2335,0,100.0
+std_compound,2335,2335,0,100.0
+min_compound,2335,2335,0,100.0
+max_compound,2335,2335,0,100.0
+mean_positive,2335,2335,0,100.0
+mean_negative,2335,2335,0,100.0
+mean_neutral,2335,2335,0,100.0
+positive_count,2335,2335,0,100.0
+negative_count,2335,2335,0,100.0
+neutral_count,2335,2335,0,100.0
+positive_ratio,2335,2335,0,100.0
+negative_ratio,2335,2335,0,100.0
+neutral_ratio,2335,2335,0,100.0
+sentiment_balance,2335,2335,0,100.0

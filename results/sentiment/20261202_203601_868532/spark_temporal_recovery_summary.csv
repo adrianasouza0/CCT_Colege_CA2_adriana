@@ -1,0 +1,2 @@
+Experiment,Run ID,Investigated Record,Initial Difference (seconds),Conversion Issue Confirmed,Compared Timestamps,Matched Timestamps,Remaining Mismatches,Matched Non-Key Values,Total Non-Key Values,Passed Checks,Total Checks,Original Date Format Confirmed,HDFS Data Modified,Recovery Time (s),Status
+E02,20261202_203601_868532,106694,3600.0,True,10000,10000,0,91050,91050,11,11,False,False,82.3615,Success

@@ -1,0 +1,5 @@
+Component,Time Zone
+Spark SQL Session,UTC
+Java Virtual Machine,Europe/Dublin
+Python System,"('GMT', 'IST')"
+TZ Environment Variable,Not Explicitly Configured

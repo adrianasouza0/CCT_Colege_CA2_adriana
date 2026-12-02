@@ -1,0 +1,5 @@
+Operation,Processed Records,Execution Time (s),Throughput (records/s)
+Spark HDFS Data Loading,20175,37.99447090299873,530.9983142417619
+Distributed Sentiment Analysis,10000,92.18866301999878,108.47320779378987
+Spark Daily Aggregation,10000,51.976906026000506,192.39313696351377
+Pandas Reference Aggregation,10000,4.163682283000526,2401.720237115109

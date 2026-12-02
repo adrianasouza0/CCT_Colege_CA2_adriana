@@ -1,0 +1,5 @@
+Evidence,Available,Size (KB)
+hdfs_storage_validation.csv,True,0.208
+hive_analytical_validation.csv,True,0.2939
+integrity_final_summary.csv,True,0.3887
+e01_final_experimental_summary.csv,True,0.5771

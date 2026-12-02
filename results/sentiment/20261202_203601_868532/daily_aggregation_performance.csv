@@ -1,0 +1,7 @@
+Operation,Execution Time (s)
+Descriptive Sentiment Analysis,9.632433759999913
+Spark Aggregation and Collection,51.976906026000506
+Pandas Reference Aggregation,4.163682283000526
+Aggregation Integrity Validation,0.44897719800064806
+Spark Aggregation and HDFS Storage,22.861478857999828
+Parquet Readback and Collection,4.895145336999121

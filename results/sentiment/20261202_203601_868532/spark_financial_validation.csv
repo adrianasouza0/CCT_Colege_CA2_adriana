@@ -1,0 +1,8 @@
+Financial Rule,Violations,Passed
+Non-positive Prices,0,True
+Negative Volume,0,True
+Non-integer Volume,0,True
+High Below Low,0,True
+Open Outside High-Low Range,0,True
+Close Outside High-Low Range,0,True
+Non-finite Numeric Values,0,True

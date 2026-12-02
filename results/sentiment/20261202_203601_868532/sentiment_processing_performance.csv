@@ -1,0 +1,6 @@
+Operation,Execution Time (s)
+Original Date Validation,2.029450681000526
+Spark Date Integration,81.93742809099967
+Sentiment Processing and Storage,92.18866301999878
+Parquet Loading and Collection,24.1958489259996
+Result Integrity Validation,2.6572658409986616

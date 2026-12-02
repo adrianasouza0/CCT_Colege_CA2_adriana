@@ -1,0 +1,13 @@
+Dataset,Attribute,Data Type,Nullable
+Stock Prices,date,date,True
+Stock Prices,open,double,True
+Stock Prices,high,double,True
+Stock Prices,low,double,True
+Stock Prices,close,double,True
+Stock Prices,adj_close,double,True
+Stock Prices,volume,bigint,True
+Stock Prices,ticker,string,True
+Twitter,id,string,True
+Twitter,date,timestamp,True
+Twitter,ticker,string,True
+Twitter,tweet,string,True

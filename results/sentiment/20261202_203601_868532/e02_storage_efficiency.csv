@@ -1,0 +1,3 @@
+Storage,Format,Records,Files,Size (Bytes),Path,Size (KiB),Bytes per Record
+HDFS,Parquet,2335,1,103160,hdfs://localhost:9000/ca2_analytics/experiments/20261202_203601_868532/processed/sentiment/daily/1796245878601210583,100.7421875,44.179871520342616
+Local,CSV,2335,1,261676,/home/adriana/CA2_BigData_Analytics/data/processed/sentiment/20261202_203601_868532/daily_sentiment.csv,255.54296875,112.06680942184154

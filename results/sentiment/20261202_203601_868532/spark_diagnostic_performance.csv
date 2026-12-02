@@ -1,0 +1,53 @@
+Operation,Execution Time (s),Return Code,Status,Output,Error
+Java Version,1.6228,0,Success,,"openjdk version ""17.0.21.1"" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)"
+Hadoop Services,2.1173,0,Success,"6273 org.apache.hadoop.hdfs.server.namenode.NameNode
+6663 org.apache.hadoop.hdfs.server.namenode.SecondaryNameNode
+6391 org.apache.hadoop.hdfs.server.datanode.DataNode
+23739 jdk.jcmd/sun.tools.jps.Jps",
+HDFS Connection,9.2068,0,Success,hdfs://localhost:9000,
+HDFS Dataset Inventory,9.7525,0,Success,"Found 41 items
+-rw-r--r--   1 adriana supergroup      28620 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/AAPL.csv
+-rw-r--r--   1 adriana supergroup       1541 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/ABNB.csv
+-rw-r--r--   1 adriana supergroup      28208 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/AMT.csv
+-rw-r--r--   1 adriana supergroup      28778 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/AMZN.csv
+-rw-r--r--   1 adriana supergroup      27660 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/BA.csv
+-rw-r--r--   1 adriana supergroup      28363 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/BABA.csv
+-rw-r--r--   1 adriana supergroup      29243 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/BAC.csv
+-rw-r--r--   1 adriana supergroup      26687 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/BKNG.csv
+-rw-r--r--   1 adriana supergroup      16826 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/BRK-A.csv
+-rw-r--r--   1 adriana supergroup      29186 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/BRK-B.csv
+-rw-r--r--   1 adriana supergroup      28805 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/CCL.csv
+-rw-r--r--   1 adriana supergroup      28068 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/CVX.csv
+-rw-r--r--   1 adriana supergroup      28809 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/DIS.csv
+-rw-r--r--   1 adriana supergroup      27989 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/FB.csv
+-rw-r--r--   1 adriana supergroup      28662 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/GOOG.csv
+-rw-r--r--   1 adriana supergroup      28754 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/GOOGL.csv
+-rw-r--r--   1 adriana supergroup      28524 2026-12-02 18:05 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/GSPC.csv
+-rw-r--r--   1 adriana supergroup      28056 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/HD.csv
+-rw-r--r--   1 adriana supergroup      28523 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/JNJ.csv
+-rw-r--r--   1 adriana supergroup      28492 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/JPM.csv
+-rw-r--r--   1 adriana supergroup      28250 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/KO.csv
+-rw-r--r--   1 adriana supergroup      28604 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/LOW.csv
+-rw-r--r--   1 adriana supergroup      27463 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/MA.csv
+-rw-r--r--   1 adriana supergroup      28447 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/MCD.csv
+-rw-r--r--   1 adriana supergroup      28497 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/META.csv
+-rw-r--r--   1 adriana supergroup      28992 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/MSFT.csv
+-rw-r--r--   1 adriana supergroup      27338 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/NFLX.csv
+-rw-r--r--   1 adriana supergroup      27997 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/NKE.csv
+-rw-r--r--   1 adriana supergroup      28162 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/NVDA.csv
+-rw-r--r--   1 adriana supergroup      29321 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/PFE.csv
+-rw-r--r--   1 adriana supergroup      28602 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/PG.csv
+-rw-r--r--   1 adriana supergroup      28673 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/PYPL.csv
+-rw-r--r--   1 adriana supergroup      28161 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/SBUX.csv
+-rw-r--r--   1 adriana supergroup      28031 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/TM.csv
+-rw-r--r--   1 adriana supergroup      29369 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/TSLA.csv
+-rw-r--r--   1 adriana supergroup      28125 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/TSM.csv
+-rw-r--r--   1 adriana supergroup      27777 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/UNH.csv
+-rw-r--r--   1 adriana supergroup      28347 2026-12-02 17:59 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/UPS.csv
+-rw-r--r--   1 adriana supergroup      27910 2026-12-02 18:00 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/V.csv
+-rw-r--r--   1 adriana supergroup      28888 2026-12-02 18:00 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/WMT.csv
+-rw-r--r--   1 adriana supergroup      28692 2026-12-02 18:00 /ca2_analytics/experiments/20261202_165915_786212/normalized/stocks/XOM.csv
+Found 1 items
+-rw-r--r--   1 adriana supergroup    1111893 2026-12-02 18:05 /ca2_analytics/experiments/20261202_165915_786212/normalized/tweets/stocktweet_normalized.csv",

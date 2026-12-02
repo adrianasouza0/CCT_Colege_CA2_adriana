@@ -1,0 +1,26 @@
+Evidence,File,Available,Size (Bytes)
+environment,spark_environment_summary.csv,True,366
+dependency,vader_dependency_recovery.csv,True,141
+session_checks,spark_session_checks.csv,True,404
+environment_checks,spark_environment_checks.csv,True,510
+spark_performance,spark_functional_performance.csv,True,196
+spark_memory,spark_memory_validation.csv,True,313
+spark_swap,spark_swap_validation.csv,True,117
+loading_performance,spark_loading_performance.csv,True,423
+loading_resources,spark_loading_resources.csv,True,126
+loading_checks,spark_data_integrity_checks.csv,True,414
+temporal_recovery,spark_temporal_recovery_summary.csv,True,406
+sentiment_checks,sentiment_integrity_checks.csv,True,565
+sentiment_performance,sentiment_processing_performance.csv,True,259
+sentiment_resources,sentiment_computational_resources.csv,True,129
+sentiment_partitions,sentiment_partition_performance.csv,True,281
+sentiment_distribution,sentiment_distribution.csv,True,97
+sentiment_statistics,sentiment_compound_statistics.csv,True,121
+daily_checks,daily_aggregation_checks.csv,True,590
+daily_storage_checks,daily_storage_validation.csv,True,192
+daily_performance,daily_aggregation_performance.csv,True,334
+daily_resources,daily_aggregation_resources.csv,True,131
+daily_storage,daily_storage_summary.csv,True,319
+daily_summary,daily_sentiment_final_summary.csv,True,901
+daily_coverage,daily_company_coverage.csv,True,1790
+daily_attributes,daily_attribute_validation.csv,True,556

@@ -1,0 +1,3 @@
+Dataset,HDFS Path,Path Exists,Expected Files,Actual Files,Size (Bytes),Passed
+Stock Prices,/ca2_analytics/experiments/20261202_165915_786212/normalized/stocks,True,41,41,1125440,True
+Twitter,/ca2_analytics/experiments/20261202_165915_786212/normalized/tweets,True,1,1,1111893,True

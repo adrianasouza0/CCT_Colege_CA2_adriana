@@ -1,0 +1,5 @@
+Category,Original Records,Aggregated Records,Match
+All Tweets,10000,10000,True
+Positive,5878,5878,True
+Negative,1898,1898,True
+Neutral,2224,2224,True

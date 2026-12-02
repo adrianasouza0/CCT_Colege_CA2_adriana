@@ -1,0 +1,7 @@
+Variable,Value,Path Exists,Status
+JAVA_HOME,/usr/lib/jvm/java-17-openjdk-amd64,True,Success
+HADOOP_HOME,/home/adriana/hadoop-3.4.2,True,Success
+HIVE_HOME,/home/adriana/apache-hive-4.0.1,True,Success
+HADOOP_CONF_DIR,/home/adriana/hadoop-3.4.2/etc/hadoop,True,Success
+SPARK_HOME,/home/adriana/CA2_BigData_Analytics/.venv/lib/python3.13/site-packages/pyspark,True,Success
+PYSPARK_PYTHON,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,True,Success

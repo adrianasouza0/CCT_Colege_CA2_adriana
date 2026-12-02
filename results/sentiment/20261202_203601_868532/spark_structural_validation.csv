@@ -1,0 +1,3 @@
+Dataset,Expected Records,Actual Records,Attributes,Unique Tickers,Missing Values,Duplicate Rows,Duplicate Keys,Invalid Dates,Record Count Match
+Stock Prices,10175,10175,8,41,0,0,0,0,True
+Twitter,10000,10000,4,37,0,0,0,0,True

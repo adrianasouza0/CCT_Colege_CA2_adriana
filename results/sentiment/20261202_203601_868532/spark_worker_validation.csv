@@ -1,0 +1,5 @@
+Partition ID,Process ID,Python Version,Python Executable,VADER Version,Processed Records,Compound Score,Passed
+0,24177,3.13.15,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,3.3.2,2,0.6468,True
+1,24179,3.13.15,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,3.3.2,2,0.6468,True
+2,24179,3.13.15,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,3.3.2,2,0.6468,True
+3,24177,3.13.15,/home/adriana/CA2_BigData_Analytics/.venv/bin/python,3.3.2,2,0.6468,True

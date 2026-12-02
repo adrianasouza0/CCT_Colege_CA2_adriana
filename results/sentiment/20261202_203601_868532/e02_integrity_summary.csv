@@ -1,0 +1,7 @@
+Stage,Passed Checks,Total Checks,Failed Checks,Success Rate (%)
+Environment Validation,12,12,0,100.0
+Spark Configuration,10,10,0,100.0
+HDFS Data Integrity,11,11,0,100.0
+Sentiment Processing,14,14,0,100.0
+Daily Aggregation,15,15,0,100.0
+Storage Validation,5,5,0,100.0

@@ -1,0 +1,3 @@
+Stage,Used Swap (GiB),Swap Utilization (%)
+Before Spark,1.8391838073730469,55.9
+After Processing,2.137939453125,64.9

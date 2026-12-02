@@ -1,0 +1,3 @@
+Framework,Input Records,Output Records,Execution Time (s),Input Location,Execution Mode,Throughput (records/s)
+Apache Spark,10000,2335,51.976906026000506,HDFS Parquet,Local Parallel,192.39313696351377
+Pandas,10000,2335,4.163682283000526,Local Memory,Local DataFrame,2401.720237115109

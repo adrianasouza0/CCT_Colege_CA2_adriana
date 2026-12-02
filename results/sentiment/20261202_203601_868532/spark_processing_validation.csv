@@ -1,0 +1,8 @@
+Validation,Expected,Actual,Passed
+Record Count,10000,10000,True
+ID Sum,49995000,49995000,True
+Calculated Value Sum,99990000,99990000,True
+Minimum ID,0,0,True
+Maximum ID,9999,9999,True
+Input Partitions,4,4,True
+Aggregation Groups,10,10,True

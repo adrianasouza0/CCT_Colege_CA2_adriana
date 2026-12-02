@@ -1,0 +1,5 @@
+Technology,Executable,Available
+java,/usr/lib/jvm/java-17-openjdk-amd64/bin/java,True
+hadoop,/home/adriana/hadoop-3.4.2/bin/hadoop,True
+hdfs,/home/adriana/hadoop-3.4.2/bin/hdfs,True
+spark-submit,/home/adriana/CA2_BigData_Analytics/.venv/lib/python3.13/site-packages/pyspark/bin/spark-submit,True

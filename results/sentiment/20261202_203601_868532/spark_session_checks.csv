@@ -1,0 +1,11 @@
+Validation,Passed,Status
+Spark Session Available,True,Success
+Spark Version Match,True,Success
+Spark Master Match,True,Success
+Default Parallelism Match,True,Success
+Spark Configuration Match,True,Success
+Synthetic Processing Correctness,True,Success
+Grouped Record Distribution,True,Success
+Python Worker Execution,True,Success
+HDFS File System Match,True,Success
+HDFS Dataset Availability,True,Success

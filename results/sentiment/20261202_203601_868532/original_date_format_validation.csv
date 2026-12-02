@@ -1,0 +1,3 @@
+Date Format,Valid Records,Invalid Records,Unambiguous Evidence
+DD/MM/YYYY,10000,0,6057
+MM/DD/YYYY,3943,6057,0

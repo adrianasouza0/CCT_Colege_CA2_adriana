@@ -1,0 +1,4 @@
+Dataset,Purpose,HDFS Path
+Stock Prices,Input,/ca2_analytics/experiments/20261202_165915_786212/normalized/stocks
+Twitter,Input,/ca2_analytics/experiments/20261202_165915_786212/normalized/tweets
+Sentiment Analysis,Planned Output,/ca2_analytics/experiments/20261202_203601_868532/processed/sentiment

@@ -1,0 +1,2 @@
+Experiment,Run ID,Python Version,Logical CPUs,Available RAM (GiB),Available Disk (GiB),PySpark Available,Previous Integrity Valid,HDFS Files,Passed Checks,Total Checks,Execution Time (s),Spark Session Started,Status,Dependency Recovery Time (s),VADER Available
+E02,20261202_203601_868532,3.13.15,3,1.2102,32.2248,True,True,42,12,12,23.5643,False,Success,3.9987,True

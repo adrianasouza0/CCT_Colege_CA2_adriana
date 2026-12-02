@@ -1,0 +1,5 @@
+Source,Timestamp,Difference (seconds),Match
+Normalized CSV Reference,2020-10-25 00:00:00+00:00,0.0,True
+Previous Pandas Conversion,2020-10-25 01:00:00+00:00,3600.0,False
+Spark SQL String,2020-10-25 00:00:00+00:00,0.0,True
+Spark Epoch Microseconds,2020-10-25 00:00:00+00:00,0.0,True

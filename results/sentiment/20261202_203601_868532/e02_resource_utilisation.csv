@@ -1,0 +1,10 @@
+Experimental Stage,Stage,Total RAM (GiB),Available RAM (GiB),Used RAM (GiB),RAM Utilization (%)
+Spark Configuration,Before Spark,3.3841781616210938,1.1670989990234375,2.2170791625976562,65.5
+Spark Configuration,After Initialization,3.3841781616210938,0.9261894226074219,2.457988739013672,72.6
+Spark Configuration,After Processing,3.3841781616210938,0.9994087219238281,2.3847694396972656,70.5
+HDFS Data Loading,Before Loading,,0.9542770385742188,,71.8
+HDFS Data Loading,After Validation,,0.9554595947265625,,71.8
+Sentiment Processing,Before Processing,,0.8402862548828125,,75.2
+Sentiment Processing,After Processing,,0.6632118225097656,,80.4
+Daily Aggregation,Before Aggregation,,0.5982780456542969,,82.3
+Daily Aggregation,After Aggregation,,0.6093597412109375,,82.0

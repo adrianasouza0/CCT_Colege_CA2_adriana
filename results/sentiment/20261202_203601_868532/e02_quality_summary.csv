@@ -1,0 +1,15 @@
+Metric,Value
+Original Tweets,10000
+Processed Tweets,10000
+Aggregated Tweet Contributions,10000
+Daily Records,2335
+Daily Attributes,17
+Unique Tickers,37
+Unique Dates,341
+Corrected Original Dates,3667
+Validated Input Non-Key Values,91050
+Validated Aggregated Non-Key Values,35025
+Aggregation Attribute Mismatches,0
+Positive Tweets,5878
+Neutral Tweets,2224
+Negative Tweets,1898
