@@ -1,0 +1,5 @@
+Directory,Subdirectories,Files,Size (Bytes),Size (KB),Status
+/ca2/raw/stocks,1,41,1091860,1066.27,Available
+/ca2/raw/tweets,1,1,1126042,1099.65,Available
+/ca2/normalized/tweets,1,1,1114657,1088.53,Available
+/ca2/processed/tweets_with_sentiment,1,2,834024,814.48,Available

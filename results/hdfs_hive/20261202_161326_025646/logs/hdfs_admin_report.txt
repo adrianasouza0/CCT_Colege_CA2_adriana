@@ -1,0 +1,42 @@
+Configured Capacity: 63222870016 (58.88 GB)
+Present Capacity: 34656976896 (32.28 GB)
+DFS Remaining: 34651226112 (32.27 GB)
+DFS Used: 5750784 (5.48 MB)
+DFS Used%: 0.02%
+Replicated Blocks:
+	Under replicated blocks: 6
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 6
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: adriana-VirtualBox
+Decommission Status : Normal
+Configured Capacity: 63222870016 (58.88 GB)
+DFS Used: 5750784 (5.48 MB)
+Non DFS Used: 25757675520 (23.99 GB)
+DFS Remaining: 34651226112 (32.27 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 54.81%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Wed Dec 02 16:14:21 GMT 2026
+Last Block Report: Wed Dec 02 15:38:55 GMT 2026
+Num of Blocks: 49
+
+
