@@ -1,0 +1,6 @@
+Directory,Exists,Derby Database
+/home/adriana/CA2_BigData/hive_metastore,True,False
+/home/adriana/CA2_BigData/metastore_db,False,False
+/home/adriana/CA2_BigData_Analytics/hive_metastore,False,False
+/home/adriana/CA2_BigData_Analytics/metastore_db,False,False
+/home/adriana/metastore_db,False,False

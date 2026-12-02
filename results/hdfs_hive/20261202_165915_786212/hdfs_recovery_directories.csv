@@ -1,0 +1,8 @@
+Directory,Accessible,Return Code,Error
+/,True,0,
+/ca2,True,0,
+/ca2_analytics,False,1,ls: `/ca2_analytics': No such file or directory
+/ca2_analytics/experiments,False,1,ls: `/ca2_analytics/experiments': No such file or directory
+/ca2_analytics/experiments/20261202_165915_786212,False,1,ls: `/ca2_analytics/experiments/20261202_165915_786212': No such file or directory
+/ca2_analytics/experiments/20261202_165915_786212/normalized/stocks,False,1,ls: `/ca2_analytics/experiments/20261202_165915_786212/normalized/stocks': No such file or directory
+/ca2_analytics/experiments/20261202_165915_786212/normalized/tweets,False,1,ls: `/ca2_analytics/experiments/20261202_165915_786212/normalized/tweets': No such file or directory

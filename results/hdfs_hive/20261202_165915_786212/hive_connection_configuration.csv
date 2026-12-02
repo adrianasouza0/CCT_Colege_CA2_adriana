@@ -1,0 +1,2 @@
+Hive Home,Beeline Executable,Connection Mode,JDBC URL,HiveServer2 TCP Available
+/home/adriana/apache-hive-4.0.1,/home/adriana/apache-hive-4.0.1/bin/beeline,Embedded,jdbc:hive2:///,False

@@ -1,0 +1,3 @@
+Dataset,Local Files,HDFS Files,File Count Match,File Names Match,Local Bytes,HDFS Bytes,Size Match,Hash Match
+Stock Prices,41,41,True,True,1125440,1125440,True,True
+Twitter,1,1,True,True,1111893,1111893,True,True

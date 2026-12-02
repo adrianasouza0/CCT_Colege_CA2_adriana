@@ -1,0 +1,2 @@
+Original Filename,Normalised Filename,Original Size (Bytes),Normalised Size (Bytes),Original SHA256,Normalised SHA256,Hash Match,Size Match,Files Before,Files After,Financial Records,Previously Stored Financial Files
+^GSPC.csv,GSPC.csv,28524,28524,1304312c733696b2111ab8f4f3c9a039e3d877ece3db22984f200bf9d05006eb,1304312c733696b2111ab8f4f3c9a039e3d877ece3db22984f200bf9d05006eb,True,True,41,41,10175,40

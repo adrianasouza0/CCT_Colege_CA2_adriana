@@ -1,0 +1,3 @@
+Dataset,Local Directory,HDFS Directory
+Stock Prices,/home/adriana/CA2_BigData_Analytics/data/normalized/20261202_165915_786212/stocks,/ca2_analytics/experiments/20261202_165915_786212/normalized/stocks
+Twitter,/home/adriana/CA2_BigData_Analytics/data/normalized/20261202_165915_786212/tweets,/ca2_analytics/experiments/20261202_165915_786212/normalized/tweets

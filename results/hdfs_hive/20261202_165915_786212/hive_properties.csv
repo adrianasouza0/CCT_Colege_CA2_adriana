@@ -1,0 +1,9 @@
+Property,Value
+javax.jdo.option.ConnectionURL,jdbc:derby:/home/adriana/CA2_BigData/hive_metastore/metastore_db;create=true
+javax.jdo.option.ConnectionDriverName,org.apache.derby.jdbc.EmbeddedDriver
+hive.metastore.uris,Not explicitly configured
+hive.metastore.warehouse.dir,hdfs://localhost:9000/user/hive/warehouse
+hive.execution.engine,Not explicitly configured
+hive.server2.thrift.port,Not explicitly configured
+hive.server2.thrift.bind.host,Not explicitly configured
+hive.server2.authentication,Not explicitly configured
