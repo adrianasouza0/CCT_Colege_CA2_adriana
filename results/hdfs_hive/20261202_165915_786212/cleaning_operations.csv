@@ -1,0 +1,17 @@
+Dataset,Operation,Records Before,Records After,Records Removed
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
+Twitter,Invalid record removal,10000,10000,0
+Stock Prices,Invalid record removal,10175,10175,0
+Twitter,Exact duplicate removal,10000,10000,0
+Stock Prices,Exact duplicate removal,10175,10175,0
