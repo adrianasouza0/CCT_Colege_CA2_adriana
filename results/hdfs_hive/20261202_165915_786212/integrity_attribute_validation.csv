@@ -1,0 +1,10 @@
+Dataset,Attribute,Comparison Method,Compared Values,Matched Values,Mismatched Values,Match (%)
+Stock Prices,open,Numeric Tolerance,10175,10175,0,100.0
+Stock Prices,high,Numeric Tolerance,10175,10175,0,100.0
+Stock Prices,low,Numeric Tolerance,10175,10175,0,100.0
+Stock Prices,close,Numeric Tolerance,10175,10175,0,100.0
+Stock Prices,adj_close,Numeric Tolerance,10175,10175,0,100.0
+Stock Prices,volume,Exact Match,10175,10175,0,100.0
+Twitter,date,Exact Match,10000,10000,0,100.0
+Twitter,ticker,Exact Match,10000,10000,0,100.0
+Twitter,tweet,Exact Match,10000,10000,0,100.0

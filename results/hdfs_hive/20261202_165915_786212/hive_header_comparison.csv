@@ -1,0 +1,5 @@
+Dataset,Object,Expected Records,Previous Count,Current Count,Previous Difference,Current Difference,Record Count Match
+Stock Prices,stock_prices,10175,10216,10216,41,41,False
+Twitter,stock_tweets,10000,10001,10001,1,1,False
+Stock Prices,stock_prices_typed,10175,10216,10216,41,41,False
+Twitter,stock_tweets_typed,10000,10001,10001,1,1,False

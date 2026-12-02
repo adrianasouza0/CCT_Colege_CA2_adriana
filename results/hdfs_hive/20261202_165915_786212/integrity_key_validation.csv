@@ -1,0 +1,3 @@
+Dataset,Local Records,Hive Records,Matched Keys,Missing From Hive,Unexpected In Hive,Key Match (%)
+Stock Prices,10175,10175,10175,0,0,100.0
+Twitter,10000,10000,10000,0,0,100.0

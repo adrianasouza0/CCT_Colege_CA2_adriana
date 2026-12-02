@@ -1,0 +1,19 @@
+Evidence,Available,Size (KB)
+hdfs_storage_paths.csv,True,0.3516
+hdfs_local_validation.csv,True,0.1113
+hdfs_upload_performance.csv,True,0.2627
+hdfs_file_integrity.csv,True,7.2021
+hdfs_storage_validation.csv,True,0.208
+hive_availability_validation.csv,True,0.1133
+hive_header_validation.csv,True,0.1797
+hive_header_performance.csv,True,0.0889
+hive_analytical_validation.csv,True,0.2939
+hive_view_correction_performance.csv,True,0.1104
+hive_final_integration_summary.csv,True,0.2129
+integrity_structural_validation.csv,True,0.2803
+integrity_key_validation.csv,True,0.1719
+integrity_attribute_validation.csv,True,0.5566
+integrity_financial_validation.csv,True,0.5059
+integrity_checks.csv,True,0.2666
+integrity_performance.csv,True,0.0957
+integrity_final_summary.csv,True,0.3887

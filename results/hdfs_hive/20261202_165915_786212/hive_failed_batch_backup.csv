@@ -1,0 +1,5 @@
+File,Size (Bytes),Status
+hive_integration_stdout.txt,98,Backed Up
+hive_integration_stderr.txt,70511,Backed Up
+hive_integration_batch.sql,3070,Backed Up
+hive_batch_performance.csv,133,Backed Up

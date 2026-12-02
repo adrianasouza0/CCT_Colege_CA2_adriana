@@ -1,0 +1,694 @@
+Picked up JAVA_TOOL_OPTIONS: --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/adriana/apache-hive-4.0.1/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/home/adriana/hadoop-3.4.2/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+Picked up JAVA_TOOL_OPTIONS: --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/home/adriana/apache-hive-4.0.1/lib/log4j-slf4j-impl-2.18.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/home/adriana/hadoop-3.4.2/share/hadoop/common/lib/slf4j-reload4j-1.7.36.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.apache.logging.slf4j.Log4jLoggerFactory]
+Hive Session ID = 414fc38f-6f4c-413d-851a-9b508c81d606
+26/12/02 19:33:15 [main]: WARN hikari.HikariConfig: objectstore - leakDetectionThreshold is less than 2000ms or more than maxLifetime, disabling it.
+26/12/02 19:33:18 [main]: WARN hikari.HikariConfig: objectstore-secondary - leakDetectionThreshold is less than 2000ms or more than maxLifetime, disabling it.
+26/12/02 19:33:45 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:33:45 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:33:45 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:33:45 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:33:45 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:33:45 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:33:59 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:00 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:00 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:00 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:00 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:00 [main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.cpc.UnionSketchUDF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.hll.UnionSketchUDF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.theta.IntersectSketchUDF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.theta.EstimateSketchUDF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.theta.ExcludeSketchUDF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.theta.UnionSketchUDF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:29 [main]: WARN exec.FunctionRegistry: UDF Class org.apache.hive.org.apache.datasketches.hive.tuple.ArrayOfDoublesSketchToValuesUDTF does not have description. Please annotate the class with the org.apache.hadoop.hive.ql.exec.Description annotation and provide the description of the function.
+26/12/02 19:34:34 [main]: WARN session.SessionState: Configuration hive.reloadable.aux.jars.path not specified
+
+
+
+26/12/02 19:34:41 [Metastore-RuntimeStats-Loader-1]: WARN hikari.HikariConfig: objectstore - leakDetectionThreshold is less than 2000ms or more than maxLifetime, disabling it.
+26/12/02 19:34:42 [Metastore-RuntimeStats-Loader-1]: WARN hikari.HikariConfig: objectstore-secondary - leakDetectionThreshold is less than 2000ms or more than maxLifetime, disabling it.
+26/12/02 19:34:44 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:44 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:44 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:44 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:44 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:44 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:48 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:48 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:48 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:48 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:48 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:48 [Metastore-RuntimeStats-Loader-1]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN hikari.HikariConfig: objectstore - leakDetectionThreshold is less than 2000ms or more than maxLifetime, disabling it.
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN hikari.HikariConfig: objectstore-secondary - leakDetectionThreshold is less than 2000ms or more than maxLifetime, disabling it.
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:54 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:55 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:55 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:55 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:55 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:55 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:55 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN DataNucleus.MetaData: Metadata has jdbc-type of null yet this is not valid. Ignored
+26/12/02 19:34:57 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 1 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/12/02 19:34:59 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 2 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/12/02 19:35:01 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 3 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+
+
+
+
+26/12/02 19:35:03 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 4 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+
+
+
+
+
+
+26/12/02 19:35:05 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 5 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+
+
+
+
+
+26/12/02 19:35:07 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 6 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+
+
+
+
+
+
+
+
+26/12/02 19:35:09 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 7 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+
+
+26/12/02 19:35:11 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 8 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/12/02 19:35:13 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 9 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/12/02 19:35:15 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: Retrying HMSHandler after 2000 ms (attempt 10 of 10) with error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+26/12/02 19:35:18 [Metastore-RuntimeStats-Loader-1]: ERROR metastore.RetryingHMSHandler: HMSHandler Fatal error: javax.jdo.JDOFatalUserException: Persistence Manager has been closed
+	at org.datanucleus.api.jdo.JDOPersistenceManager.assertIsOpen(JDOPersistenceManager.java:2232)
+	at org.datanucleus.api.jdo.JDOPersistenceManager.evictAll(JDOPersistenceManager.java:482)
+	at org.apache.hadoop.hive.metastore.ObjectStore.rollbackTransaction(ObjectStore.java:719)
+	at org.apache.hadoop.hive.metastore.ObjectStore.getRuntimeStats(ObjectStore.java:14817)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RawStoreProxy.invoke(RawStoreProxy.java:97)
+	at jdk.proxy2/jdk.proxy2.$Proxy34.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HMSHandler.get_runtime_stats(HMSHandler.java:10882)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingHMSHandler.invokeInternal(RetryingHMSHandler.java:91)
+	at org.apache.hadoop.hive.metastore.AbstractHMSHandlerProxy.invoke(AbstractHMSHandlerProxy.java:82)
+	at jdk.proxy2/jdk.proxy2.$Proxy36.get_runtime_stats(Unknown Source)
+	at org.apache.hadoop.hive.metastore.HiveMetaStoreClient.getRuntimeStats(HiveMetaStoreClient.java:5272)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.hadoop.hive.metastore.RetryingMetaStoreClient.invoke(RetryingMetaStoreClient.java:213)
+	at jdk.proxy2/jdk.proxy2.$Proxy37.getRuntimeStats(Unknown Source)
+	at org.apache.hadoop.hive.ql.plan.mapper.MetastoreStatsConnector$RuntimeStatsLoader.run(MetastoreStatsConnector.java:85)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+26/12/02 19:36:29 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN calcite.RelOptHiveTable: No Stats for ca2_analytics_20261202_165915_786212@stock_prices, Columns: date, volume, high, ticker, low, adj_close, close, open
+No Stats for ca2_analytics_20261202_165915_786212@stock_prices, Columns: date, volume, high, ticker, low, adj_close, close, open
+
+
+
+
+
+
+
+
+
+
+
+
+26/12/02 19:36:37 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN calcite.RelOptHiveTable: No Stats for ca2_analytics_20261202_165915_786212@stock_tweets, Columns: date, ticker, id, tweet
+No Stats for ca2_analytics_20261202_165915_786212@stock_tweets, Columns: date, ticker, id, tweet
+
+
+
+26/12/02 19:36:40 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN optimizer.SimpleFetchOptimizer: Cannot determine basic stats for table: _dummy_database@_dummy_table from metastore. Falling back.
+
+
+
+
+26/12/02 19:36:42 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN optimizer.SimpleFetchOptimizer: Cannot determine basic stats for table: _dummy_database@_dummy_table from metastore. Falling back.
+
+
+
+
+
+
+
+26/12/02 19:36:45 [HiveServer2-Background-Pool: Thread-108]: WARN ql.Driver: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. tez) or using Hive 1.X releases.
+Query ID = adriana_20261202193642_506bd0e9-17be-4d73-b9bd-3c08299ae7a7
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+26/12/02 19:36:47 [HiveServer2-Background-Pool: Thread-108]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:36:47 [HiveServer2-Background-Pool: Thread-108]: WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+Job running in-process (local Hadoop)
+26/12/02 19:37:12 [HiveServer2-Background-Pool: Thread-108]: WARN mapreduce.Counters: Group org.apache.hadoop.mapred.Task$Counter is deprecated. Use org.apache.hadoop.mapreduce.TaskCounter instead
+2026-12-02 19:37:12,047 Stage-1 map = 0%,  reduce = 0%
+2026-12-02 19:37:24,033 Stage-1 map = 33%,  reduce = 0%, Cumulative CPU 14.33 sec
+2026-12-02 19:37:31,939 Stage-1 map = 62%,  reduce = 0%, Cumulative CPU 23.25 sec
+2026-12-02 19:37:34,283 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 25.13 sec
+26/12/02 19:37:34 [pool-14-thread-1]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-02 19:37:39,985 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 30.71 sec
+MapReduce Total cumulative CPU time: 30 seconds 710 msec
+Ended Job = job_local189031747_0001
+MapReduce Jobs Launched: 
+Stage-Stage-1:  Cumulative CPU: 30.71 sec   HDFS Read: 2250880 HDFS Write: 0 HDFS EC Read: 0 SUCCESS
+Total MapReduce CPU Time Spent: 30 seconds 710 msec
+
+
+
+
+
+
+
+
+26/12/02 19:37:41 [HiveServer2-Background-Pool: Thread-134]: WARN ql.Driver: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. tez) or using Hive 1.X releases.
+Query ID = adriana_20261202193740_5e83e745-f23f-4b59-8734-9b2b8f6e9e77
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+26/12/02 19:37:41 [HiveServer2-Background-Pool: Thread-134]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:37:41 [HiveServer2-Background-Pool: Thread-134]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:37:41 [HiveServer2-Background-Pool: Thread-134]: WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+Job running in-process (local Hadoop)
+26/12/02 19:37:50 [HiveServer2-Background-Pool: Thread-134]: WARN mapreduce.Counters: Group org.apache.hadoop.mapred.Task$Counter is deprecated. Use org.apache.hadoop.mapreduce.TaskCounter instead
+2026-12-02 19:37:50,659 Stage-1 map = 0%,  reduce = 0%
+26/12/02 19:37:52 [pool-20-thread-1]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-02 19:37:52,707 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 3.71 sec
+MapReduce Total cumulative CPU time: 3 seconds 710 msec
+Ended Job = job_local1672785263_0002
+MapReduce Jobs Launched: 
+Stage-Stage-1:  Cumulative CPU: 3.71 sec   HDFS Read: 4474666 HDFS Write: 0 HDFS EC Read: 0 SUCCESS
+Total MapReduce CPU Time Spent: 3 seconds 710 msec
+
+
+
+
+
+
+
+
+26/12/02 19:37:53 [HiveServer2-Background-Pool: Thread-152]: WARN ql.Driver: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. tez) or using Hive 1.X releases.
+Query ID = adriana_20261202193753_6ee4490a-f9aa-4655-9ba2-de9f434a8395
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+26/12/02 19:37:53 [HiveServer2-Background-Pool: Thread-152]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:37:53 [HiveServer2-Background-Pool: Thread-152]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:37:53 [HiveServer2-Background-Pool: Thread-152]: WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+Job running in-process (local Hadoop)
+26/12/02 19:37:56 [HiveServer2-Background-Pool: Thread-152]: WARN mapreduce.Counters: Group org.apache.hadoop.mapred.Task$Counter is deprecated. Use org.apache.hadoop.mapreduce.TaskCounter instead
+2026-12-02 19:37:56,251 Stage-1 map = 0%,  reduce = 0%
+26/12/02 19:37:58 [pool-24-thread-1]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-02 19:37:59,298 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 3.69 sec
+MapReduce Total cumulative CPU time: 3 seconds 690 msec
+Ended Job = job_local916851324_0003
+MapReduce Jobs Launched: 
+Stage-Stage-1:  Cumulative CPU: 3.69 sec   HDFS Read: 6725546 HDFS Write: 0 HDFS EC Read: 0 SUCCESS
+Total MapReduce CPU Time Spent: 3 seconds 690 msec
+
+
+
+
+
+
+
+
+26/12/02 19:37:59 [HiveServer2-Background-Pool: Thread-166]: WARN ql.Driver: Hive-on-MR is deprecated in Hive 2 and may not be available in the future versions. Consider using a different execution engine (i.e. tez) or using Hive 1.X releases.
+Query ID = adriana_20261202193759_9831e82c-273d-4b7e-b056-017ebfd38bc8
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+26/12/02 19:38:00 [HiveServer2-Background-Pool: Thread-166]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:38:00 [HiveServer2-Background-Pool: Thread-166]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+26/12/02 19:38:00 [HiveServer2-Background-Pool: Thread-166]: WARN mapreduce.JobResourceUploader: Hadoop command-line option parsing not performed. Implement the Tool interface and execute your application with ToolRunner to remedy this.
+Job running in-process (local Hadoop)
+26/12/02 19:38:03 [HiveServer2-Background-Pool: Thread-166]: WARN mapreduce.Counters: Group org.apache.hadoop.mapred.Task$Counter is deprecated. Use org.apache.hadoop.mapreduce.TaskCounter instead
+2026-12-02 19:38:03,742 Stage-1 map = 0%,  reduce = 0%
+26/12/02 19:38:04 [pool-28-thread-1]: WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-02 19:38:04,751 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 2.58 sec
+2026-12-02 19:38:05,769 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 2.82 sec
+MapReduce Total cumulative CPU time: 2 seconds 820 msec
+Ended Job = job_local1985259771_0004
+MapReduce Jobs Launched: 
+Stage-Stage-1:  Cumulative CPU: 2.82 sec   HDFS Read: 8949332 HDFS Write: 0 HDFS EC Read: 0 SUCCESS
+Total MapReduce CPU Time Spent: 2 seconds 820 msec
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+26/12/02 19:38:06 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN calcite.RelOptHiveTable: No Stats for ca2_analytics_20261202_165915_786212@stock_prices, Columns: date, volume, high, ticker, low, adj_close, close, open
+No Stats for ca2_analytics_20261202_165915_786212@stock_prices, Columns: date, volume, high, ticker, low, adj_close, close, open
+26/12/02 19:38:06 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN optimizer.SimpleFetchOptimizer: Table ca2_analytics_20261202_165915_786212@stock_prices is external table, falling back to filesystem scan.
+
+
+
+
+
+
+
+
+
+
+
+26/12/02 19:38:08 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN calcite.RelOptHiveTable: No Stats for ca2_analytics_20261202_165915_786212@stock_tweets, Columns: date, ticker, id, tweet
+No Stats for ca2_analytics_20261202_165915_786212@stock_tweets, Columns: date, ticker, id, tweet
+26/12/02 19:38:08 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN optimizer.SimpleFetchOptimizer: Table ca2_analytics_20261202_165915_786212@stock_tweets is external table, falling back to filesystem scan.
+
+
+
+26/12/02 19:38:09 [3418048c-b419-4e97-9f39-93aec1a21eca main]: WARN optimizer.SimpleFetchOptimizer: Cannot determine basic stats for table: _dummy_database@_dummy_table from metastore. Falling back.
+26/12/02 19:38:09 [shutdown-hook-0]: WARN util.ShutdownHookManager: Shutdown in progress, cannot cancel a deleteOnExit
+26/12/02 19:38:09 [shutdown-hook-0]: WARN util.ShutdownHookManager: Shutdown in progress, cannot cancel a deleteOnExit

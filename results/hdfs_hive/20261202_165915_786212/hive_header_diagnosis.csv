@@ -1,0 +1,2 @@
+Detected Headers,Direct Counts Match,Non-Header Counts Match,Diagnosis,Status
+42,False,True,CSV header rows are being interpreted as data records.,Header Filtering Required

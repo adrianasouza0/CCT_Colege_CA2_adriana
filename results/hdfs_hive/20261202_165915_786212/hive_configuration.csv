@@ -1,0 +1,9 @@
+Parameter,Value
+Database,ca2_analytics_20261202_165915_786212
+Database Location,/ca2_analytics/experiments/20261202_165915_786212/hive_database
+Connection Mode,Embedded
+JDBC URL,jdbc:hive2:///
+Stock Table,stock_prices
+Twitter Table,stock_tweets
+Stock View,stock_prices_typed
+Twitter View,stock_tweets_typed

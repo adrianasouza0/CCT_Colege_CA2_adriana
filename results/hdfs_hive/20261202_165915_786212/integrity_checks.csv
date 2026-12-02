@@ -1,0 +1,9 @@
+Validation,Passed,Status
+Record Counts,True,Success
+Missing Values,True,Success
+Duplicate Rows,True,Success
+Duplicate Keys,True,Success
+Valid Dates,True,Success
+Financial Consistency,True,Success
+Record Key Correspondence,True,Success
+Attribute Correspondence,True,Success

@@ -1,0 +1,5 @@
+ANALYTICAL_COUNT	stock_prices_typed	10175
+ANALYTICAL_COUNT	stock_tweets_typed	10000
+REMAINING_HEADERS	stock_prices_typed	0
+REMAINING_HEADERS	stock_tweets_typed	0
+ANALYTICAL_VIEWS_COMPLETED

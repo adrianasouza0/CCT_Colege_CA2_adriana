@@ -1,0 +1,9 @@
+Metric,Value,Unit
+Record Key Correspondence,100.0,%
+Attribute Correspondence,100.0,%
+Textual Correspondence,100.0,%
+Missing Values,0.0,Values
+Duplicate Rows,0.0,Records
+Invalid Dates,0.0,Records
+Financial Rule Violations,0.0,Violations
+Attribute Mismatches,0.0,Values

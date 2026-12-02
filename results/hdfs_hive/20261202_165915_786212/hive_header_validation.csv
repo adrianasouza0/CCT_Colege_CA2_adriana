@@ -1,0 +1,3 @@
+Dataset,CSV Files,Detected Headers,Expected Records,Direct Count,Non-Header Records,Non-Header Count Match
+Stock Prices,41,41,10175,10216,10175,True
+Twitter,1,1,10000,10001,10000,True

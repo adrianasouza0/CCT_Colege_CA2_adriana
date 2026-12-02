@@ -1,0 +1,2 @@
+Financial Records,Twitter Records,Total Records,Missing Values,Duplicate Rows,Duplicate Keys,Invalid Dates,Financial Rule Violations,Missing Record Keys,Unexpected Record Keys,Compared Non-Key Values,Matched Non-Key Values,Mismatched Non-Key Values,Passed Checks,Total Checks,Extraction Time (s),Validation Time (s),Status
+10175,10000,20175,0,0,0,0,0,0,0,91050,91050,0,8,8,184.5066,11.0019,Success

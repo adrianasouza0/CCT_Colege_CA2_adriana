@@ -1,0 +1,32 @@
+STOCK_TABLE_PROPERTIES_START
+EXTERNAL	TRUE
+bucketing_version	2
+external.table.purge	false
+numFiles	41
+numFilesErasureCoded	0
+skip.header.line.count	1
+totalSize	1125440
+transient_lastDdlTime	1796237979
+STOCK_TABLE_PROPERTIES_END
+TWEET_TABLE_PROPERTIES_START
+EXTERNAL	TRUE
+bucketing_version	2
+external.table.purge	false
+numFiles	1
+numFilesErasureCoded	0
+skip.header.line.count	1
+totalSize	1111893
+transient_lastDdlTime	1796237981
+TWEET_TABLE_PROPERTIES_END
+hive.compute.query.using.stats=false
+hive.optimize.metadataonly=false
+hive.cbo.enable=false
+HEADER_VALIDATION	stock_prices	41
+HEADER_VALIDATION	stock_tweets	1
+DIRECT_COUNT	stock_prices	10216
+DIRECT_COUNT	stock_tweets	10001
+DIRECT_COUNT	stock_prices_typed	10216
+DIRECT_COUNT	stock_tweets_typed	10001
+NON_HEADER_COUNT	stock_prices	10175
+NON_HEADER_COUNT	stock_tweets	10000
+HEADER_DIAGNOSTICS_COMPLETED

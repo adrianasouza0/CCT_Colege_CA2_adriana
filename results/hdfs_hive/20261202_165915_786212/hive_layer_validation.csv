@@ -1,0 +1,5 @@
+Layer,Object,Object Type,Records,Data Records,CSV Headers,Evidence
+Storage Layer,stock_prices,External Table,10216,10175,41,Step 15.D
+Storage Layer,stock_tweets,External Table,10001,10000,1,Step 15.D
+Analytical Layer,stock_prices_typed,View,10175,10175,0,Step 15.E
+Analytical Layer,stock_tweets_typed,View,10000,10000,0,Step 15.E

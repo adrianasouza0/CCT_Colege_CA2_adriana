@@ -1,0 +1,5 @@
+Dataset,Source,Records,Attributes,Missing Values,Duplicate Rows,Duplicate Keys,Missing Keys,Invalid Dates,Unique Tickers
+Stock Prices,Local CSV,10175,8,0,0,0,0,0,41
+Stock Prices,Hive View,10175,8,0,0,0,0,0,41
+Twitter,Local CSV,10000,4,0,0,0,0,0,37
+Twitter,Hive View,10000,4,0,0,0,0,0,37

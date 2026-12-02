@@ -1,0 +1,11 @@
+Parameter,Value
+Java Home,/usr/lib/jvm/java-17-openjdk-amd64
+Affected Module,java.base
+Affected Package,java.util.concurrent.atomic
+Affected Library,Kryo
+Exception,InaccessibleObjectException
+Recovery Strategy,Temporary JVM Module Access
+Java Tool Options,--add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+JVM Configuration Valid,True
+Hive SQL Recovery,Pending Validation
+Permanent System Changes,False

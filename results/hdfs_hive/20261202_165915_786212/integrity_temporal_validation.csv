@@ -1,0 +1,5 @@
+Dataset,Source,Minimum Date,Maximum Date,Unique Dates,Invalid Dates
+Stock Prices,Local CSV,2019-12-31 00:00:00+00:00,2020-12-31 00:00:00+00:00,254,0
+Stock Prices,Hive View,2019-12-31 00:00:00+00:00,2020-12-31 00:00:00+00:00,254,0
+Twitter,Local CSV,2020-01-01 00:00:00+00:00,2020-12-31 00:00:00+00:00,341,0
+Twitter,Hive View,2020-01-01 00:00:00+00:00,2020-12-31 00:00:00+00:00,341,0

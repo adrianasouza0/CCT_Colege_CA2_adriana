@@ -1,0 +1,15 @@
+Source,Validation Rule,Violations
+Local CSV,Non-Positive Prices,0
+Local CSV,Negative Volume,0
+Local CSV,Non-Integer Volume,0
+Local CSV,High Lower Than Low,0
+Local CSV,Open Outside High-Low Range,0
+Local CSV,Close Outside High-Low Range,0
+Local CSV,Non-Finite Numeric Values,0
+Hive View,Non-Positive Prices,0
+Hive View,Negative Volume,0
+Hive View,Non-Integer Volume,0
+Hive View,High Lower Than Low,0
+Hive View,Open Outside High-Low Range,0
+Hive View,Close Outside High-Low Range,0
+Hive View,Non-Finite Numeric Values,0

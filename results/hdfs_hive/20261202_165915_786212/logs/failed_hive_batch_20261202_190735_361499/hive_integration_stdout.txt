@@ -1,0 +1,6 @@
+OBJECT_LIST_START
+stock_prices
+stock_prices_typed
+stock_tweets
+stock_tweets_typed
+OBJECT_LIST_END

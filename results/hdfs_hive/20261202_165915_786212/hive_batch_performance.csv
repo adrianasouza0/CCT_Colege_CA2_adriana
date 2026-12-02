@@ -1,0 +1,2 @@
+Operation,Connection Mode,Beeline Sessions,Execution Time (s),Return Code,Status
+Hive Integration Batch,Embedded,1,411.9106,0,Success

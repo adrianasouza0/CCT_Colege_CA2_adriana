@@ -1,0 +1,13 @@
+Dataset,Position,Attribute,External Type,View Type
+Stock Prices,1,date,STRING,DATE
+Stock Prices,2,open,STRING,DOUBLE
+Stock Prices,3,high,STRING,DOUBLE
+Stock Prices,4,low,STRING,DOUBLE
+Stock Prices,5,close,STRING,DOUBLE
+Stock Prices,6,adj_close,STRING,DOUBLE
+Stock Prices,7,volume,STRING,BIGINT
+Stock Prices,8,ticker,STRING,STRING
+Twitter,1,id,STRING,STRING
+Twitter,2,date,STRING,TIMESTAMP
+Twitter,3,ticker,STRING,STRING
+Twitter,4,tweet,STRING,STRING

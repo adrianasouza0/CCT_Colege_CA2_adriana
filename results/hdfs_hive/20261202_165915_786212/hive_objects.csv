@@ -1,0 +1,5 @@
+Object,Expected Type,Exists
+stock_prices,External Table,True
+stock_tweets,External Table,True
+stock_prices_typed,View,True
+stock_tweets_typed,View,True
