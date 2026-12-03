@@ -1,0 +1,15 @@
+Database,Metric,Total Samples,Valid Samples,Missing Samples,Invalid Samples,Availability (%)
+MySQL,CPU Utilization (%),34,34,0,0,100.0
+MySQL,Available RAM (MiB),34,34,0,0,100.0
+MySQL,RAM Utilization (%),34,34,0,0,100.0
+MySQL,Database RSS (MiB),34,34,0,0,100.0
+MySQL,Swap Utilization (%),34,34,0,0,100.0
+MySQL,Swap In (KiB/s),34,34,0,0,100.0
+MySQL,Swap Out (KiB/s),34,34,0,0,100.0
+MongoDB,CPU Utilization (%),19,19,0,0,100.0
+MongoDB,Available RAM (MiB),19,19,0,0,100.0
+MongoDB,RAM Utilization (%),19,19,0,0,100.0
+MongoDB,Database RSS (MiB),19,19,0,0,100.0
+MongoDB,Swap Utilization (%),19,19,0,0,100.0
+MongoDB,Swap In (KiB/s),19,19,0,0,100.0
+MongoDB,Swap Out (KiB/s),19,19,0,0,100.0

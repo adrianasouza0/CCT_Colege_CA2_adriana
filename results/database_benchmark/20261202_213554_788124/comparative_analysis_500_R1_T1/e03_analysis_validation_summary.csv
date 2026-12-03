@@ -1,0 +1,2 @@
+Experiment,Run ID,Databases,Workloads,Expected Scenarios,Recovered Scenarios,Successful Load Operations,Successful Run Operations,Total Successful Operations,Reported Errors,Performance Metric Records,Resource Samples,Missing Applicable Latency Metrics,Invalid Latency Metrics,Passed Validations,Failed Validations,Ready for Comparative Analysis,Execution Time (s),Status
+E03,20261202_213554_788124,2,3,6,6,3000,3000,6000,0,316,53,0,0,23,0,True,16.4519,Success

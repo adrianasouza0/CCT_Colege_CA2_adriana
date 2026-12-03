@@ -1,0 +1,8 @@
+Category,Filename,Exists,Size (KiB)
+Configuration,benchmark_configuration.json,True,0.4404296875
+Experimental Plan,e03_formal_experimental_plan.csv,True,0.314453125
+Benchmark Summary,e03_formal_benchmark_summary.csv,True,2.4853515625
+Performance Metrics,e03_formal_benchmark_metrics.csv,True,21.142578125
+Resource Metrics,e03_formal_benchmark_resources.csv,True,7.248046875
+Preliminary Results,e03_formal_preliminary_results.csv,True,0.4150390625
+Experimental Status,e03_formal_benchmark_status.csv,True,0.279296875
