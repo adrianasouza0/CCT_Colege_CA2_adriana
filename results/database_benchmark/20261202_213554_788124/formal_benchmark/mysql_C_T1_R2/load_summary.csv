@@ -1,0 +1,2 @@
+Phase,Return Code,Expected Operations,Successful Operations,Reported Errors,Throughput (ops/sec),YCSB Runtime (ms),Execution Time (s),Resource Samples,Interruption Reason,Success
+load,0,10000,10000.0,0,14.921119501753978,670191.0,687.5938553720007,199,,True

@@ -1,0 +1,5 @@
+Database,Stage,CPU Utilization (%),Available RAM (GiB),RAM Utilization (%),Swap Utilization (%)
+MongoDB,Before load,33.1,0.9874534606933594,70.8,80.4
+MongoDB,After load,5.0,1.0105056762695312,70.1,80.6
+MongoDB,Before run,38.4,1.0101814270019531,70.1,80.6
+MongoDB,After run,49.8,1.0419502258300781,69.2,80.7

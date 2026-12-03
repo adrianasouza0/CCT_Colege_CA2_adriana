@@ -1,0 +1,2 @@
+Experiment,Run ID,Pilot ID,Workload,Record Count,Operation Count,Threads,Passed Checks,Total Checks,YCSB Integration Validated,Status
+E03,20261202_213554_788124,3ac57b9ac810,A,100,100,1,6,6,True,Success

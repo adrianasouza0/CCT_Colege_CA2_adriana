@@ -1,0 +1,2 @@
+Experiment,Database,Table,Initial Records,YCSB Pattern Records,Unexpected Records,Deleted Records,Final Records,Table Integrity,Execution Time (s),Ready for Benchmark,Status
+E03,MySQL,usertable,2506,2506,0,2506,0,True,49.558,True,Success

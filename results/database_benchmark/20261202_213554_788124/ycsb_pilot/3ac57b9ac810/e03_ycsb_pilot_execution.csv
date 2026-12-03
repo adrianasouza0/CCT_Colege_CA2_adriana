@@ -1,0 +1,5 @@
+Database,Phase,Return Code,Expected Operations,Successful Operations,Reported Errors,Throughput (ops/sec),Execution Time (s),Success,Log
+MongoDB,load,0,100,100.0,0,13.12852829197847,8.347446161002154,True,/home/adriana/CA2_BigData_Analytics/results/database_benchmark/20261202_213554_788124/ycsb_pilot/3ac57b9ac810/logs/mongodb_load.log
+MongoDB,run,0,100,100.0,0,22.197558268590456,7.318054831001064,True,/home/adriana/CA2_BigData_Analytics/results/database_benchmark/20261202_213554_788124/ycsb_pilot/3ac57b9ac810/logs/mongodb_run.log
+MySQL,load,0,100,100.0,0,19.688915140775745,8.069436246001715,True,/home/adriana/CA2_BigData_Analytics/results/database_benchmark/20261202_213554_788124/ycsb_pilot/3ac57b9ac810/logs/mysql_load.log
+MySQL,run,0,100,100.0,0,26.98327037236913,5.191399696999724,True,/home/adriana/CA2_BigData_Analytics/results/database_benchmark/20261202_213554_788124/ycsb_pilot/3ac57b9ac810/logs/mysql_run.log

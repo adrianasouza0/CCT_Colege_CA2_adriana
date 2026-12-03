@@ -1,0 +1,44 @@
+mongo client connection created with mongodb://127.0.0.1:27017/ycsb_e03
+[OVERALL], RunTime(ms), 2575
+[OVERALL], Throughput(ops/sec), 38.83495145631068
+[TOTAL_GCS_G1_Young_Generation], Count, 2
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 23
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.8932038834951457
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 2
+[TOTAL_GC_TIME], Time(ms), 23
+[TOTAL_GC_TIME_%], Time(%), 0.8932038834951457
+[READ], Operations, 48
+[READ], AverageLatency(us), 13522.854166666666
+[READ], LatencyVariance(us), 1.719024660874566E9
+[READ], MinLatency(us), 1863
+[READ], MaxLatency(us), 296556
+[READ], 95thPercentileLatency(us), 17000
+[READ], 99thPercentileLatency(us), 296000
+[READ], Return=OK, 48
+[CLEANUP], Operations, 1
+[CLEANUP], AverageLatency(us), 12794.0
+[CLEANUP], LatencyVariance(us), 0.0
+[CLEANUP], MinLatency(us), 12794
+[CLEANUP], MaxLatency(us), 12794
+[CLEANUP], 95thPercentileLatency(us), 12000
+[CLEANUP], 99thPercentileLatency(us), 12000
+[UPDATE], Operations, 52
+[UPDATE], AverageLatency(us), 7748.692307692308
+[UPDATE], LatencyVariance(us), 2.6092905328402363E7
+[UPDATE], MinLatency(us), 2003
+[UPDATE], MaxLatency(us), 30566
+[UPDATE], 95thPercentileLatency(us), 18000
+[UPDATE], 99thPercentileLatency(us), 30000
+[UPDATE], Return=OK, 52
+
+/usr/lib/jvm/java-17-openjdk-amd64/bin/java -cp /home/adriana/ycsb-0.17.0/mongodb-binding/conf:/home/adriana/ycsb-0.17.0/conf:/home/adriana/ycsb-0.17.0/lib/htrace-core4-4.1.0-incubating.jar:/home/adriana/ycsb-0.17.0/lib/jackson-core-asl-1.9.4.jar:/home/adriana/ycsb-0.17.0/lib/jackson-mapper-asl-1.9.4.jar:/home/adriana/ycsb-0.17.0/lib/HdrHistogram-2.1.4.jar:/home/adriana/ycsb-0.17.0/lib/core-0.17.0.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/logback-classic-1.1.2.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongo-java-driver-3.8.0.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/slf4j-api-1.7.25.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/snappy-java-1.1.7.1.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-binding-0.17.0.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/logback-core-1.1.2.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar site.ycsb.Client -db site.ycsb.db.MongoDbClient -P /home/adriana/ycsb-0.17.0/workloads/workloada -P /tmp/ycsb_w71ydt1q.properties -p recordcount=100 -p operationcount=100 -p fieldcount=10 -p fieldlength=100 -p table=usertable -p measurementtype=histogram -threads 1 -t
+Picked up JAVA_TOOL_OPTIONS: -Xms64m -Xmx256m
+Command line: -db site.ycsb.db.MongoDbClient -P /home/adriana/ycsb-0.17.0/workloads/workloada -P /tmp/ycsb_w71ydt1q.properties -p recordcount=100 -p operationcount=100 -p fieldcount=10 -p fieldlength=100 -p table=usertable -p measurementtype=histogram -threads 1 -t
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []

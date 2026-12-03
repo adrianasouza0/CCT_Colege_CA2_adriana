@@ -1,0 +1,2 @@
+Experiment,Run ID,Planned Scenarios,Completed Scenarios,Remaining Scenarios,Completion Rate (%),Successful Load Operations,Successful Run Operations,Total Successful Operations,Benchmark Ready for Analysis,Status
+E03,20261202_213554_788124,6,6,0,100.0,3000.0,3000.0,6000.0,True,Success

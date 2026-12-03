@@ -1,0 +1,7 @@
+Validation,Passed,Status
+MongoDB Load,True,Success
+MongoDB Workload,True,Success
+MongoDB Cleanup,True,Success
+MySQL Load,True,Success
+MySQL Workload,True,Success
+MySQL Cleanup,True,Success

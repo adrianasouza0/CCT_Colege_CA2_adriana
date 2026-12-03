@@ -1,0 +1,25 @@
+Database,Phase,Category,Metric,Value,Scenario ID,Workload,Threads,Repetition
+MySQL,run,OVERALL,RunTime(ms),2974.0,mysql_C_T1_R1,C,1,1
+MySQL,run,OVERALL,Throughput(ops/sec),168.12373907195695,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GCS_G1_Young_Generation,Count,2.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GC_TIME_G1_Young_Generation,Time(ms),19.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GC_TIME_%_G1_Young_Generation,Time(%),0.6388702084734365,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GCS_G1_Old_Generation,Count,0.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GC_TIME_G1_Old_Generation,Time(ms),0.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GC_TIME_%_G1_Old_Generation,Time(%),0.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GCs,Count,2.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GC_TIME,Time(ms),19.0,mysql_C_T1_R1,C,1,1
+MySQL,run,TOTAL_GC_TIME_%,Time(%),0.6388702084734365,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,Operations,500.0,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,AverageLatency(us),3008.99,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,MinLatency(us),710.0,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,MaxLatency(us),132863.0,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,95thPercentileLatency(us),4643.0,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,99thPercentileLatency(us),5755.0,mysql_C_T1_R1,C,1,1
+MySQL,run,READ,Return=OK,500.0,mysql_C_T1_R1,C,1,1
+MySQL,run,CLEANUP,Operations,1.0,mysql_C_T1_R1,C,1,1
+MySQL,run,CLEANUP,AverageLatency(us),16632.0,mysql_C_T1_R1,C,1,1
+MySQL,run,CLEANUP,MinLatency(us),16624.0,mysql_C_T1_R1,C,1,1
+MySQL,run,CLEANUP,MaxLatency(us),16639.0,mysql_C_T1_R1,C,1,1
+MySQL,run,CLEANUP,95thPercentileLatency(us),16639.0,mysql_C_T1_R1,C,1,1
+MySQL,run,CLEANUP,99thPercentileLatency(us),16639.0,mysql_C_T1_R1,C,1,1

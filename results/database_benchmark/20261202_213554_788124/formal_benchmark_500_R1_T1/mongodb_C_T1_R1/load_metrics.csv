@@ -1,0 +1,25 @@
+Database,Phase,Category,Metric,Value,Scenario ID,Workload,Threads,Repetition
+MongoDB,load,OVERALL,RunTime(ms),4272.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,OVERALL,Throughput(ops/sec),117.04119850187266,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GCS_G1_Young_Generation,Count,3.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GC_TIME_G1_Young_Generation,Time(ms),125.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GC_TIME_%_G1_Young_Generation,Time(%),2.9260299625468162,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GCS_G1_Old_Generation,Count,0.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GC_TIME_G1_Old_Generation,Time(ms),0.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GC_TIME_%_G1_Old_Generation,Time(%),0.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GCs,Count,3.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GC_TIME,Time(ms),125.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,TOTAL_GC_TIME_%,Time(%),2.9260299625468162,mongodb_C_T1_R1,C,1,1
+MongoDB,load,CLEANUP,Operations,1.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,CLEANUP,AverageLatency(us),8300.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,CLEANUP,MinLatency(us),8296.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,CLEANUP,MaxLatency(us),8303.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,CLEANUP,95thPercentileLatency(us),8303.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,CLEANUP,99thPercentileLatency(us),8303.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,Operations,500.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,AverageLatency(us),3224.946,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,MinLatency(us),1009.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,MaxLatency(us),159359.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,95thPercentileLatency(us),6219.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,99thPercentileLatency(us),17215.0,mongodb_C_T1_R1,C,1,1
+MongoDB,load,INSERT,Return=OK,500.0,mongodb_C_T1_R1,C,1,1

@@ -1,0 +1,12 @@
+Database,Phase,Category,Metric,Value,Latency (ms)
+MongoDB,run,READ,AverageLatency(us),33767.18,33.76718
+MongoDB,run,READ,95thPercentileLatency(us),25000.0,25.0
+MongoDB,run,UPDATE,AverageLatency(us),7171.24,7.17124
+MongoDB,run,UPDATE,95thPercentileLatency(us),34000.0,34.0
+MongoDB,run,UPDATE,99thPercentileLatency(us),65000.0,65.0
+MySQL,run,READ,AverageLatency(us),11992.760869565218,11.992760869565219
+MySQL,run,READ,95thPercentileLatency(us),16000.0,16.0
+MySQL,run,READ,99thPercentileLatency(us),257000.0,257.0
+MySQL,run,UPDATE,AverageLatency(us),29600.35185185185,29.60035185185185
+MySQL,run,UPDATE,95thPercentileLatency(us),53000.0,53.0
+MySQL,run,UPDATE,99thPercentileLatency(us),85000.0,85.0

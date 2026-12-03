@@ -1,0 +1,8 @@
+Component,Available
+YCSB Launcher,True
+Java 17,True
+Workload A,True
+JDBC Libraries,True
+MySQL Connector,True
+MongoDB Libraries,True
+MongoDB Java Driver,True

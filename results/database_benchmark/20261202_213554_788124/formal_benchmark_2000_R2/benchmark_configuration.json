@@ -1,0 +1,23 @@
+{
+    "experiment": "E03",
+    "run_id": "20261202_213554_788124",
+    "pilot_id": "3ac57b9ac810",
+    "record_count": 2000,
+    "operation_count": 2000,
+    "field_count": 10,
+    "field_length": 100,
+    "workloads": [
+        "A",
+        "B",
+        "C"
+    ],
+    "threads": [
+        1,
+        2
+    ],
+    "repetitions": 2,
+    "measurement_type": "hdrhistogram",
+    "sampling_interval_seconds": 2,
+    "random_seed": 42,
+    "java_heap_limit_mib": 256
+}

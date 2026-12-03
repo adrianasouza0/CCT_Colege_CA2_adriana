@@ -1,0 +1,4 @@
+Scenario ID,Database,Workload,Threads,Repetition,Phase,Timestamp,Elapsed Time (s),CPU Utilization (%),Available RAM (MiB),RAM Utilization (%),Database RSS (MiB),Swap Utilization (%),Swap In (KiB/s),Swap Out (KiB/s)
+mongodb_C_T1_R1,MongoDB,C,1,1,load,2026-12-03T11:31:42.013785,2.005158351999853,62.5,1719.4609375,50.4,191.44921875,12.5,0.0,0.0
+mongodb_C_T1_R1,MongoDB,C,1,1,load,2026-12-03T11:31:44.148779,4.140155477999997,71.5,1710.26171875,50.6,191.77734375,12.5,0.0,0.0
+mongodb_C_T1_R1,MongoDB,C,1,1,load,2026-12-03T11:31:46.301998,6.293375336999816,21.4,1750.46875,49.5,192.0625,12.5,0.0,0.0

@@ -1,0 +1,40 @@
+/usr/lib/jvm/java-17-openjdk-amd64/bin/java -cp /home/adriana/ycsb-0.17.0/mongodb-binding/conf:/home/adriana/ycsb-0.17.0/conf:/home/adriana/ycsb-0.17.0/lib/htrace-core4-4.1.0-incubating.jar:/home/adriana/ycsb-0.17.0/lib/jackson-core-asl-1.9.4.jar:/home/adriana/ycsb-0.17.0/lib/jackson-mapper-asl-1.9.4.jar:/home/adriana/ycsb-0.17.0/lib/HdrHistogram-2.1.4.jar:/home/adriana/ycsb-0.17.0/lib/core-0.17.0.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/logback-classic-1.1.2.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongo-java-driver-3.8.0.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/slf4j-api-1.7.25.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/snappy-java-1.1.7.1.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-binding-0.17.0.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/logback-core-1.1.2.jar:/home/adriana/ycsb-0.17.0/mongodb-binding/lib/mongodb-async-driver-2.0.1.jar site.ycsb.Client -db site.ycsb.db.MongoDbClient -P /home/adriana/ycsb-0.17.0/workloads/workloada -P /tmp/ycsb_r3ipq_5s.properties -p recordcount=500 -p operationcount=500 -p fieldcount=10 -p fieldlength=100 -p fieldlengthdistribution=constant -p table=usertable -p measurementtype=hdrhistogram -threads 1 -t
+Picked up JAVA_TOOL_OPTIONS: -Xms64m -Xmx256m
+Command line: -db site.ycsb.db.MongoDbClient -P /home/adriana/ycsb-0.17.0/workloads/workloada -P /tmp/ycsb_r3ipq_5s.properties -p recordcount=500 -p operationcount=500 -p fieldcount=10 -p fieldlength=100 -p fieldlengthdistribution=constant -p table=usertable -p measurementtype=hdrhistogram -threads 1 -t
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+mongo client connection created with mongodb://127.0.0.1:27017/ycsb_e03
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+[OVERALL], RunTime(ms), 3976
+[OVERALL], Throughput(ops/sec), 125.75452716297787
+[TOTAL_GCS_G1_Young_Generation], Count, 3
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 33
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.829979879275654
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 3
+[TOTAL_GC_TIME], Time(ms), 33
+[TOTAL_GC_TIME_%], Time(%), 0.829979879275654
+[READ], Operations, 258
+[READ], AverageLatency(us), 4254.899224806201
+[READ], MinLatency(us), 1040
+[READ], MaxLatency(us), 26159
+[READ], 95thPercentileLatency(us), 9271
+[READ], 99thPercentileLatency(us), 19983
+[READ], Return=OK, 258
+[CLEANUP], Operations, 1
+[CLEANUP], AverageLatency(us), 11308.0
+[CLEANUP], MinLatency(us), 11304
+[CLEANUP], MaxLatency(us), 11311
+[CLEANUP], 95thPercentileLatency(us), 11311
+[CLEANUP], 99thPercentileLatency(us), 11311
+[UPDATE], Operations, 242
+[UPDATE], AverageLatency(us), 4496.512396694215
+[UPDATE], MinLatency(us), 1043
+[UPDATE], MaxLatency(us), 182143
+[UPDATE], 95thPercentileLatency(us), 7959
+[UPDATE], 99thPercentileLatency(us), 13671
+[UPDATE], Return=OK, 242
