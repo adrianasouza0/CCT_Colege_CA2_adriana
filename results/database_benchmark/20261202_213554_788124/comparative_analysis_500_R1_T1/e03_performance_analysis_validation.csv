@@ -1,0 +1,16 @@
+Validation,Passed,Status
+Complete Throughput Comparison,True,Passed
+Complete Mean Throughput Summary,True,Passed
+Complete Execution Time Comparison,True,Passed
+Complete Latency Comparison,True,Passed
+Complete READ Latency Comparison,True,Passed
+Complete UPDATE Latency Comparison,True,Passed
+Complete Tail Latency Analysis,True,Passed
+Valid Latency Percentiles,True,Passed
+Complete Operation Distribution,True,Passed
+Valid Individual Operation Counts,True,Passed
+Valid Workload Operation Counts,True,Passed
+Read-only Workload C,True,Passed
+Complete Performance Winner Summary,True,Passed
+Complete Figure Generation,True,Passed
+Valid Figure Files,True,Passed

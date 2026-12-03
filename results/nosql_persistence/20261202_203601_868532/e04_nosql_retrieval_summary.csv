@@ -1,0 +1,2 @@
+Experiment,Source Run ID,Database,Collection,Source Records,Retrieved Documents,Retrieved Attributes,Unique Tickers,Compared Attribute Values,Integrity Status,Retrieval Time (s),Retrieval Throughput (docs/sec),Query Ticker,Query Period,Query Records,Query Time (s),Total Execution Time (s),Status
+E04,20261202_203601_868532,ca2_analytics,daily_sentiment,2335,2335,17,37,39695,Passed,0.5944530300002953,3927.980651387781,AAPL,2020-Q1,81,0.15741850400081603,1.9531796080009372,Success

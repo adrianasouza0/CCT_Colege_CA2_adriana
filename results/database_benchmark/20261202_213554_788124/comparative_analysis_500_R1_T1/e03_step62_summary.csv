@@ -1,0 +1,2 @@
+Experiment,Run ID,Compared Databases,Compared Workloads,Throughput Comparisons,Latency Comparisons,Execution Time Comparisons,Tail Latency Records,Operation Distribution Records,Generated Figures,Passed Validations,Failed Validations,Ready for Resource Analysis,Execution Time (s),Status
+E03,20261202_213554_788124,2,3,6,15,6,10,12,11,15,0,True,37.5259,Success

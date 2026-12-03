@@ -1,0 +1,11 @@
+Metric,Database,Best Results,Compared Scenarios
+Load Throughput,MySQL,0,3
+Load Throughput,MongoDB,3,3
+Run Throughput,MySQL,1,3
+Run Throughput,MongoDB,2,3
+Average Latency,MySQL,2,5
+Average Latency,MongoDB,3,5
+P95 Latency,MySQL,2,5
+P95 Latency,MongoDB,3,5
+P99 Latency,MySQL,2,5
+P99 Latency,MongoDB,3,5

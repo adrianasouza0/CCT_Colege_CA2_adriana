@@ -1,0 +1,2 @@
+Experiment,Source Run ID,Database,Collection,Source Records,Source Attributes,Initial Documents,Inserted Documents,Matched Documents,Modified Documents,Processed Documents,Final Collection Documents,Batch Size,Storage Time (s),Storage Throughput (docs/sec),Total Execution Time (s),Status
+E04,20261202_203601_868532,ca2_analytics,daily_sentiment,2335,17,0,2335,0,0,2335,2335,500,2.7873196420005115,837.7223641003465,6.783875921000799,Success

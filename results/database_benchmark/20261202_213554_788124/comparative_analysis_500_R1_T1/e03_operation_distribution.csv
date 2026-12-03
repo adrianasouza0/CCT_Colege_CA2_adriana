@@ -1,0 +1,13 @@
+Scenario ID,Database,Workload,Operation,Observed Operations,Observed Proportion (%),Source
+mysql_B_T1_R1,MySQL,B,READ,468.0,93.60000000000001,YCSB Reported
+mysql_B_T1_R1,MySQL,B,UPDATE,32.0,6.4,YCSB Reported
+mysql_A_T1_R1,MySQL,A,READ,258.0,51.6,YCSB Reported
+mysql_A_T1_R1,MySQL,A,UPDATE,242.0,48.4,YCSB Reported
+mysql_C_T1_R1,MySQL,C,READ,500.0,100.0,YCSB Reported
+mysql_C_T1_R1,MySQL,C,UPDATE,0.0,0.0,Not Applicable
+mongodb_B_T1_R1,MongoDB,B,READ,479.0,95.8,YCSB Reported
+mongodb_B_T1_R1,MongoDB,B,UPDATE,21.0,4.2,YCSB Reported
+mongodb_A_T1_R1,MongoDB,A,READ,258.0,51.6,YCSB Reported
+mongodb_A_T1_R1,MongoDB,A,UPDATE,242.0,48.4,YCSB Reported
+mongodb_C_T1_R1,MongoDB,C,READ,500.0,100.0,YCSB Reported
+mongodb_C_T1_R1,MongoDB,C,UPDATE,0.0,0.0,Not Applicable
