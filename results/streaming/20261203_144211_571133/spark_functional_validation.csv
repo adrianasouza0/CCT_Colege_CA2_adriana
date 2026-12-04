@@ -1,0 +1,2 @@
+Stream Run ID,Processed Records,Expected Sum,Computed Sum,Input Partitions,Execution Time (s),Status
+20261203_144211_571133,100,4950,4950,2,109.8562121369996,Success

@@ -1,0 +1,3 @@
+Dataset,Records,Attributes,Unique_Tickers,Start_Date,End_Date,Missing_Values
+Financial Data,10175,8,41,2019-12-31,2020-12-31,0
+Sentiment Data,2335,17,37,2020-01-01,2020-12-31,0

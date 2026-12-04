@@ -1,0 +1,4 @@
+message_id,batch_id,event_time,kafka_offset,kafka_partition,kafka_timestamp,sentiment,sentiment_score,source,stream_run_id,ticker,tweet
+56292c64-16f2-4fd6-a79c-0cf0f8cdadd9,2,2026-12-03T15:17:05.440032+00:00,0,0,2026-12-03 15:17:05.453,Negative,-0.4019,user_input,20261203_144211_571133,TESLA,The cars had many defects.
+a26f6381-ede5-40d5-b5d8-f05bc122c096,1,2026-12-03T15:16:23.684834+00:00,3,1,2026-12-03 15:16:23.839,Positive,0.3182,user_input,20261203_144211_571133,APLLE,Apple reports an increase in sales
+c7d7718d-4fa8-471b-ba44-f2c8b8cf146a,3,2026-12-03T15:17:48.714692+00:00,1,0,2026-12-03 15:17:48.816,Neutral,0.0,user_input,20261203_144211_571133,SANSUMG,very high-quality phones

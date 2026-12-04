@@ -1,0 +1,13 @@
+Parameter,Value
+Stream Run ID,20261203_144211_571133
+Kafka Server,127.0.0.1:9092
+Kafka Topic,ca2_financial_sentiment_stream
+Spark Version,4.0.1
+Spark Master,local[2]
+Spark Driver Memory,512m
+Streaming Source,True
+Message Attributes,6
+MongoDB Database,ca2_analytics
+MongoDB Collection,streaming_sentiment
+Checkpoint Directory,/home/adriana/CA2_BigData_Analytics/checkpoints/streaming/20261203_144211_571133
+Status,Configured

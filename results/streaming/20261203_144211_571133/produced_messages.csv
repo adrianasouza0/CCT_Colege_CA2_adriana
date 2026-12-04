@@ -1,0 +1,4 @@
+message_id,stream_run_id,ticker,tweet,event_time,source
+a7d584fc-a836-479c-a4ee-2f77a23f73b7,20261203_144211_571133,AAPL,Apple reports strong revenue growth and excellent financial results. Copiar mensagem,2026-12-03T15:00:20.536621+00:00,user_input
+40eec124-1877-4728-983c-bc420dd03e8b,20261203_144211_571133,AAPL,Apple reports an increase in sales,2026-12-03T15:02:32.081164+00:00,user_input
+832f5514-32ca-4b0e-91f9-895f556457d4,20261203_144211_571133,MSFT,Tesla reports an decrease in sales,2026-12-03T15:03:47.962205+00:00,user_input
