@@ -1,0 +1,2 @@
+Stream Run ID,Produced Messages,Processed Messages,Unique Messages,Duplicate Messages,Missing Messages,Validated Message Attributes,Kafka Metadata Validation,Message Integrity,Processing Success Rate (%),Mean Kafka Delivery Time (s),Post-Production Waiting Time (s),Total Execution Time (s),Status
+20261208_191955_815615,3,3,3,0,0,18,Passed,Passed,100.0,0.39130388333342125,9.852189226000519,180.9922045859994,Success

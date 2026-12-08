@@ -1,0 +1,4 @@
+message_id,batch_id,event_time,kafka_offset,kafka_partition,kafka_timestamp,sentiment,sentiment_score,source,stream_run_id,ticker,tweet
+2a6c70fa-7840-4370-acfd-e704f1d0381d,3,2026-12-08T19:26:35.545650+00:00,6,0,2026-12-08 19:26:35.545,Positive,0.6369,user_input,20261208_191955_815615,INDT,best product I’ve ever sold
+c2289d90-c5d9-444a-9384-3bdc8f0f9a85,1,2026-12-08T19:26:06.910576+00:00,6,1,2026-12-08 19:26:06.927,Negative,-0.7351,user_input,20261208_191955_815615,SAMSUNG,bad phones with many problems
+f13af83b-9f08-4c7d-a601-b7dfd2177db9,2,2026-12-08T19:26:17.343866+00:00,5,0,2026-12-08 19:26:17.344,Negative,-0.7351,user_input,20261208_191955_815615,MOTOROLA,bad phones with many problems

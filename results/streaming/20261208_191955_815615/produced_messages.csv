@@ -1,0 +1,4 @@
+message_id,stream_run_id,ticker,tweet,event_time,source
+1039e8ce-40e8-449c-a19c-e3442225b290,20261208_191955_815615,MOTOROLA,best product I have ever sold,2026-12-08T19:23:12.267355+00:00,user_input
+0f1bb99b-8913-4544-a103-86837fa81c36,20261208_191955_815615,SIDIA,good phones,2026-12-08T19:24:00.940766+00:00,user_input
+27d1ce34-2d80-435e-ab62-4f7acc0b1781,20261208_191955_815615,SAMSUNG,bad phones with many problems,2026-12-08T19:24:50.360362+00:00,user_input
