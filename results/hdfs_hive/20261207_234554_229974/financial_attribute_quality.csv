@@ -1,0 +1,9 @@
+Attribute,Data Type,Missing Values,Missing (%),Unique Values
+Date,str,0,0.0,254
+Open,float64,0,0.0,8653
+High,float64,0,0.0,8774
+Low,float64,0,0.0,8767
+Close,float64,0,0.0,8862
+Adj Close,float64,0,0.0,9718
+Volume,int64,0,0.0,9535
+Ticker,str,0,0.0,41

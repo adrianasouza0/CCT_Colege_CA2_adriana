@@ -1,0 +1,8 @@
+Operation,Execution Time (s),Return Code,Status,Output,Error
+Java Version,1.7638,0,Success,,"openjdk version ""17.0.21.1"" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-26.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)"
+Hadoop Services,4.6739,0,Success,12941 jdk.jcmd/sun.tools.jps.Jps,
+HDFS Connection,42.6914,0,Success,hdfs://localhost:9000,
+HDFS Dataset Inventory,31.5712,1,Failed,,"ls: Call From adriana-VirtualBox/127.0.1.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused
+ls: Call From adriana-VirtualBox/127.0.1.1 to localhost:9000 failed on connection exception: java.net.ConnectException: Connection refused; For more details see:  http://wiki.apache.org/hadoop/ConnectionRefused"

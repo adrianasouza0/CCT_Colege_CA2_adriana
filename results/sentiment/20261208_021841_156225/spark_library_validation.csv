@@ -1,0 +1,7 @@
+Library,Version,Available,Status
+pyspark,4.0.1,True,Success
+pandas,3.1.2,True,Success
+numpy,2.5.5,True,Success
+matplotlib,3.11.2,True,Success
+psutil,7.2.2,True,Success
+vaderSentiment,3.3.2,True,Success

@@ -1,0 +1,3 @@
+Dataset,Expected Files,HDFS Files,Expected Bytes,HDFS Bytes,File Count Match,Size Match
+Stock Prices,41,0,1125440,0,False,False
+Twitter,1,0,1111893,0,False,False

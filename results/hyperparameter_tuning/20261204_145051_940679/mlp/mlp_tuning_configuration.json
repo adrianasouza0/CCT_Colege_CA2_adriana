@@ -1,0 +1,188 @@
+{
+    "run_id": "20261204_145051_940679",
+    "feature_run_id": "20261204_140826_857786",
+    "initial_mlp_run_id": "20261204_144133_890320",
+    "model": "MLP",
+    "scikit_learn_version": "1.9.1",
+    "candidate_configurations": [
+        {
+            "id": "M0",
+            "hidden_layers": [
+                8,
+                4
+            ],
+            "alpha": 0.01,
+            "max_iter": 1000,
+            "target": "Close"
+        },
+        {
+            "id": "M1",
+            "hidden_layers": [
+                8,
+                4
+            ],
+            "alpha": 0.01,
+            "max_iter": 2000,
+            "target": "Close"
+        },
+        {
+            "id": "M2",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 0.01,
+            "max_iter": 2000,
+            "target": "Close"
+        },
+        {
+            "id": "M3",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 0.1,
+            "max_iter": 2000,
+            "target": "Close"
+        },
+        {
+            "id": "M4",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 1.0,
+            "max_iter": 2000,
+            "target": "Close"
+        },
+        {
+            "id": "M5",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 0.1,
+            "max_iter": 2000,
+            "target": "Return"
+        },
+        {
+            "id": "M6",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 1.0,
+            "max_iter": 2000,
+            "target": "Return"
+        }
+    ],
+    "selected_configurations": {
+        "AAPL": {
+            "id": "M5",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 0.1,
+            "max_iter": 2000,
+            "target": "Return",
+            "converged": true,
+            "validation_mape": 6.824893781058461,
+            "selection_status": "Converged candidate"
+        },
+        "AMZN": {
+            "id": "M6",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 1.0,
+            "max_iter": 2000,
+            "target": "Return",
+            "converged": true,
+            "validation_mape": 2.995944071762714,
+            "selection_status": "Converged candidate"
+        },
+        "BA": {
+            "id": "M3",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 0.1,
+            "max_iter": 2000,
+            "target": "Close",
+            "converged": true,
+            "validation_mape": 3.582597973313611,
+            "selection_status": "Converged candidate"
+        },
+        "DIS": {
+            "id": "M4",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 1.0,
+            "max_iter": 2000,
+            "target": "Close",
+            "converged": true,
+            "validation_mape": 2.2639236614812543,
+            "selection_status": "Converged candidate"
+        },
+        "TSLA": {
+            "id": "M6",
+            "hidden_layers": [
+                4
+            ],
+            "alpha": 1.0,
+            "max_iter": 2000,
+            "target": "Return",
+            "converged": true,
+            "validation_mape": 7.751738878328209,
+            "selection_status": "Converged candidate"
+        }
+    },
+    "common_parameters": {
+        "activation": "relu",
+        "solver": "lbfgs",
+        "random_state": 42,
+        "tol": 0.0001,
+        "max_fun": 15000,
+        "early_stopping": false
+    },
+    "selected_tickers": [
+        "AAPL",
+        "AMZN",
+        "BA",
+        "DIS",
+        "TSLA"
+    ],
+    "predictive_features": [
+        "close",
+        "close_lag_1",
+        "close_lag_3",
+        "close_lag_5",
+        "return_1d",
+        "return_5d",
+        "moving_average_5d",
+        "volatility_5d",
+        "volume",
+        "tweet_count",
+        "mean_compound",
+        "sentiment_balance",
+        "sentiment_available"
+    ],
+    "forecast_horizons": [
+        1,
+        3,
+        5
+    ],
+    "target_columns": [
+        "target_close_1d",
+        "target_close_3d",
+        "target_close_5d"
+    ],
+    "feature_scaling": "Training-only StandardScaler",
+    "target_scaling": "Training-only StandardScaler",
+    "forecast_strategy": "Direct multi-output",
+    "selection_metric": "Mean MAPE",
+    "tie_breaker": "Mean RMSE",
+    "convergence_preferred": true,
+    "non_converged_fallback_allowed": true,
+    "return_definition": "Future_Close / Origin_Close - 1",
+    "price_reconstruction": "Origin_Close * (1 + Return)",
+    "numerical_thread_limit": 1,
+    "initial_results_reused": true,
+    "test_evaluation_performed": false
+}

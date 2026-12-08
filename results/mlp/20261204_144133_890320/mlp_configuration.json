@@ -1,0 +1,102 @@
+{
+    "run_id": "20261204_144133_890320",
+    "feature_run_id": "20261204_140826_857786",
+    "model": "MLP",
+    "implementation": "Scikit-learn MLPRegressor",
+    "sklearn_version": "1.9.1",
+    "hyperparameters": {
+        "hidden_layer_sizes": [
+            8,
+            4
+        ],
+        "activation": "relu",
+        "solver": "lbfgs",
+        "alpha": 0.01,
+        "max_iter": 1000,
+        "max_fun": 15000,
+        "tol": 0.0001,
+        "random_state": 42,
+        "early_stopping": false,
+        "shuffle": false
+    },
+    "selected_tickers": [
+        "AAPL",
+        "AMZN",
+        "BA",
+        "DIS",
+        "TSLA"
+    ],
+    "predictive_features": [
+        "close",
+        "close_lag_1",
+        "close_lag_3",
+        "close_lag_5",
+        "return_1d",
+        "return_5d",
+        "moving_average_5d",
+        "volatility_5d",
+        "volume",
+        "tweet_count",
+        "mean_compound",
+        "sentiment_balance",
+        "sentiment_available"
+    ],
+    "target_columns": [
+        "target_close_1d",
+        "target_close_3d",
+        "target_close_5d"
+    ],
+    "forecast_horizons": [
+        1,
+        3,
+        5
+    ],
+    "forecast_strategy": "Direct multi-output",
+    "feature_scaling": "Training-only StandardScaler",
+    "target_scaling": "Training-only StandardScaler",
+    "temporal_boundaries": {
+        "AAPL": {
+            "training_start": "2019-12-31",
+            "training_end": "2020-08-06",
+            "validation_start": "2020-08-07",
+            "validation_end": "2020-10-19",
+            "test_start": "2020-10-20",
+            "test_end": "2020-12-31"
+        },
+        "AMZN": {
+            "training_start": "2019-12-31",
+            "training_end": "2020-08-06",
+            "validation_start": "2020-08-07",
+            "validation_end": "2020-10-19",
+            "test_start": "2020-10-20",
+            "test_end": "2020-12-31"
+        },
+        "BA": {
+            "training_start": "2019-12-31",
+            "training_end": "2020-08-06",
+            "validation_start": "2020-08-07",
+            "validation_end": "2020-10-19",
+            "test_start": "2020-10-20",
+            "test_end": "2020-12-31"
+        },
+        "DIS": {
+            "training_start": "2019-12-31",
+            "training_end": "2020-08-06",
+            "validation_start": "2020-08-07",
+            "validation_end": "2020-10-19",
+            "test_start": "2020-10-20",
+            "test_end": "2020-12-31"
+        },
+        "TSLA": {
+            "training_start": "2019-12-31",
+            "training_end": "2020-08-06",
+            "validation_start": "2020-08-07",
+            "validation_end": "2020-10-19",
+            "test_start": "2020-10-20",
+            "test_end": "2020-12-31"
+        }
+    },
+    "evaluation_dataset": "Validation",
+    "test_evaluation_performed": false,
+    "hyperparameter_tuning_performed": false
+}

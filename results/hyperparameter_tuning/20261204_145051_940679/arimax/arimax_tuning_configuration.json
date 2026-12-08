@@ -1,0 +1,117 @@
+{
+    "run_id": "20261204_145051_940679",
+    "feature_run_id": "20261204_140826_857786",
+    "initial_arimax_run_id": "20261204_143238_321522",
+    "model": "ARIMAX",
+    "statsmodels_version": "0.15.0",
+    "initial_order": [
+        1,
+        1,
+        1
+    ],
+    "candidate_orders": [
+        [
+            1,
+            1,
+            1
+        ],
+        [
+            0,
+            1,
+            0
+        ],
+        [
+            1,
+            1,
+            0
+        ],
+        [
+            0,
+            1,
+            1
+        ],
+        [
+            2,
+            1,
+            1
+        ],
+        [
+            1,
+            1,
+            2
+        ]
+    ],
+    "selected_orders": {
+        "AAPL": [
+            2,
+            1,
+            1
+        ],
+        "AMZN": [
+            1,
+            1,
+            2
+        ],
+        "BA": [
+            0,
+            1,
+            0
+        ],
+        "DIS": [
+            0,
+            1,
+            1
+        ],
+        "TSLA": [
+            0,
+            1,
+            0
+        ]
+    },
+    "model_options": {
+        "seasonal_order": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "trend": "n",
+        "enforce_stationarity": true,
+        "enforce_invertibility": true
+    },
+    "fit_options": {
+        "disp": false,
+        "maxiter": 100
+    },
+    "recovered_options": [
+        "enforce_invertibility",
+        "enforce_stationarity",
+        "trend"
+    ],
+    "selected_tickers": [
+        "AAPL",
+        "AMZN",
+        "BA",
+        "DIS",
+        "TSLA"
+    ],
+    "exogenous_features": [
+        "mean_compound",
+        "sentiment_balance",
+        "tweet_count",
+        "sentiment_available"
+    ],
+    "forecast_horizons": [
+        1,
+        3,
+        5
+    ],
+    "selection_metric": "Mean MAPE",
+    "tie_breaker": "Mean RMSE",
+    "convergence_required": true,
+    "forecast_strategy": "Rolling-origin",
+    "future_exogenous_strategy": "Persistence",
+    "parameter_refitting": false,
+    "initial_results_reused": true,
+    "test_evaluation_performed": false
+}

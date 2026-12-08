@@ -1,0 +1,2 @@
+Library,Version,Installation Required,Installation Successful,Functional Tests,Passed Tests,Execution Time (s),Status
+vaderSentiment,3.3.2,False,True,3,3,0.5335,Success

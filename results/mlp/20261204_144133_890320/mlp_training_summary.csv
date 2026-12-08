@@ -1,0 +1,21 @@
+Ticker,Model,Architecture,Training_Records,Validation_Origins,Predictive_Features,Output_Neurons,Trainable_Parameters,Predictions,Iterations,Training_Loss,Converged,Training_Time_Seconds,Forecasting_Time_Seconds,Total_Time_Seconds,Warnings
+AAPL,MLP,"(8, 4)",142,46,13,3,163,138,1000,0.0189896038601967,False,4.044645988000411,0.0022615859998040833,4.239655876999677,"lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+AMZN,MLP,"(8, 4)",142,46,13,3,163,138,792,0.009735308560222583,True,4.060874523999701,0.0009730740002851235,4.243108553999264,
+BA,MLP,"(8, 4)",142,46,13,3,163,138,1000,0.0114435440886539,False,39.80369640799927,0.09399989200028358,40.12082398199891,"lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"
+DIS,MLP,"(8, 4)",142,46,13,3,163,138,739,0.030169907927416455,True,5.41674529500051,0.005575682000198867,5.765677880999647,
+TSLA,MLP,"(8, 4)",142,46,13,3,163,138,1000,0.014616591056959323,False,5.91605082499882,0.011622530999375158,6.054148305998751,"lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html"

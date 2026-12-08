@@ -1,0 +1,12 @@
+Component,Available
+Project Directory,True
+Previous Project,True
+Raw Data Directory,True
+Normalised Directory,True
+Results Directory,True
+Java,True
+Hadoop,False
+HDFS,False
+Hive,False
+Spark,True
+PySpark,True

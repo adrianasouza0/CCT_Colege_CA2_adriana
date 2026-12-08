@@ -1,0 +1,5 @@
+PID,Process,Status
+17267,SecondaryNameNode,Running
+16986,DataNode,Running
+16861,NameNode,Running
+19822,Jps,Running

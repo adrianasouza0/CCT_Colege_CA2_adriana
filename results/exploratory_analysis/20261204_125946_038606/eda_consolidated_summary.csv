@@ -1,0 +1,14 @@
+Metric,Value
+Original Financial Records,10175.0
+Original Sentiment Records,2335.0
+Original Financial Assets,41.0
+Common Financial Assets,37.0
+Selected Companies,5.0
+Selected Financial Records,1270.0
+Selected Sentiment Records,1101.0
+Selected Tweets,7820.0
+Mean Sentiment Coverage (%),77.2414
+Sentiment Features Analysed,3.0
+Forecast Horizons,3.0
+Correlation Combinations,45.0
+Valid Correlations,45.0

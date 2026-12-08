@@ -1,0 +1,6 @@
+Ticker,Model_Ready_Records,Training_Records,Validation_Records,Test_Records,Removed_Training_Boundary,Removed_Validation_Boundary,Removed_Test_Boundary,Total_Removed,Final_Records
+AAPL,244,142,46,46,5,5,0,10,234
+AMZN,244,142,46,46,5,5,0,10,234
+BA,244,142,46,46,5,5,0,10,234
+DIS,244,142,46,46,5,5,0,10,234
+TSLA,244,142,46,46,5,5,0,10,234

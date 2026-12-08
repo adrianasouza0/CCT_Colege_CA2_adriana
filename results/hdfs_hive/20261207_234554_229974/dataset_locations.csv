@@ -1,0 +1,3 @@
+Dataset,Path,Size (KB)
+Twitter,/home/adriana/CA2_BigData/data/raw/stock-tweet-and-price/stocktweet/stocktweet.csv,1099.65
+Stock Prices,/home/adriana/CA2_BigData/data/raw/stock-tweet-and-price/stockprice,1066.27

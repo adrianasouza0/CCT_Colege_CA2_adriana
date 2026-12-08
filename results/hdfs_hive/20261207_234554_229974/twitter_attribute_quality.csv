@@ -1,0 +1,5 @@
+Attribute,Data Type,Missing Values,Missing (%),Unique Values
+id,int64,0,0.0,10000
+date,str,0,0.0,341
+ticker,str,0,0.0,37
+tweet,str,0,0.0,10000
